@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Senegal Corporate Supply</title>
+<meta name="description" content="Senegal Corporate Supply (SCS) — partenaire d'approvisionnement B2B au Sénégal : pièces de flottes, références techniques complexes et sourcing international. Pré-lancement 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, exact B2B procurement partner — specialist, not a parts shop.
+   IDEA: a technical drawing sheet — the parts others can't find, drawn and specified.
+   PICTURE: navy line-art "blueprint" of a turbocharger, ECU and injection pump with a verification slip.
+   COLOUR and TYPE: white dominant, navy #102B46 for type and two bands, gold #BC944D accents; Archivo wide titles.
+   LAYOUT: white hero with CTA in the first mobile screen, compact grids, closing navy band with the form, footer with Dalal credit. */
+:root{color-scheme:light dark;
+  --navy:#102B46;--gold:#BC944D;
+  --bg:light-dark(#ffffff,#0b1b2c);--bg2:light-dark(#f4f6f9,#10243a);
+  --ink:light-dark(#18232f,#e9eef4);--mute:light-dark(#4f5d6c,#a9b6c4);
+  --line:light-dark(#dfe5ec,#23405e);--head:light-dark(#102B46,#ffffff);--card:light-dark(#ffffff,#132a43);
+  --goldt:light-dark(#8a6a30,#d9b679);--draw:light-dark(#102B46,#cfe0f2);--paper:light-dark(#f6f8fb,#0f2338);--grid:light-dark(#e3e9f0,#1b3550)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Archivo",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding:clamp(36px,4.8vw,72px) max(5vw,18px)}
+h1,h2,h3{font-stretch:112%;line-height:1.08;text-wrap:balance;margin:0;color:var(--head)}
+h2{font-size:clamp(26px,3.2vw,38px);font-weight:750}
+h3{font-size:18px;font-weight:700}
+p{margin:0}
+.lead{font-size:17px;color:var(--mute);max-width:64ch;margin-top:10px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.alt{background:var(--bg2)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ck{position:relative;padding-left:22px}
+.ck::before{content:"";position:absolute;left:2px;top:.45em;width:11px;height:6px;border-left:2.5px solid var(--gold);border-bottom:2.5px solid var(--gold);transform:rotate(-45deg)}
+svg.draw{display:block;width:100%;height:auto}
+svg .s{fill:none;stroke:var(--draw);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+svg .g{fill:none;stroke:var(--gold);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+svg .s.f{fill:var(--card)}svg .gf{fill:var(--gold)}
+svg .d{fill:none;stroke:var(--mute);stroke-width:1;stroke-dasharray:3 4}
+.draw text{font:600 11px "Archivo",sans-serif;fill:var(--mute)}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 95%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:14px;padding:9px max(5vw,18px);max-width:1280px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none}
+.brand svg{width:34px;height:38px;flex:none}
+.wm{line-height:1.05}.wm b{display:block;font-stretch:118%;font-weight:800;letter-spacing:.06em;color:var(--head);font-size:16px}
+.wm span{display:block;font-stretch:112%;font-weight:600;letter-spacing:.04em;color:var(--head);font-size:11px}
+nav{margin-left:auto;display:flex;gap:22px}
+nav a{text-decoration:none;font-weight:600;font-size:15px;color:var(--mute);padding:10px 0}
+nav a:hover{color:var(--head)}
+.lang{display:flex;border:1px solid var(--line);border-radius:6px;overflow:hidden;flex:none}
+.lang button{font:600 14px "Archivo",sans-serif;border:0;background:transparent;color:var(--mute);padding:0 11px;min-height:40px;min-width:42px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--navy);color:#fff}
+.hq,.menu{display:none}
+.menu{border:1px solid var(--line);background:transparent;border-radius:6px;min-width:44px;min-height:40px;cursor:pointer;color:var(--head)}
+.menu svg{width:20px;height:20px}
+.hq{font:700 14px "Archivo",sans-serif;background:var(--gold);color:#0d2136;text-decoration:none;border-radius:6px;padding:0 12px;min-height:40px;align-items:center}
+
+/* hero */
+.hero{padding-top:clamp(24px,4vw,60px)}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);align-items:center}
+.tag{font-size:13.5px;font-weight:700;color:var(--goldt)}
+.hero h1{font-size:clamp(34px,5vw,58px);font-weight:800;margin-top:10px}
+.hero .lead{font-size:18px;margin-top:14px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:6px;font:700 16px "Archivo",sans-serif;text-decoration:none;cursor:pointer;border:2px solid transparent}
+.btn.gold{background:var(--gold);color:#0d2136}.btn.gold:hover{background:#cba45e}
+.btn.line{border-color:var(--head);color:var(--head)}.btn.line:hover{background:var(--bg2)}
+.micro{font-size:13.5px;color:var(--mute);margin-top:10px}
+.trust{display:flex;flex-wrap:wrap;gap:8px 20px;margin:20px 0 0;padding:14px 0 0;border-top:1px solid var(--line);list-style:none}
+.trust li{font-weight:600;font-size:14.5px;color:var(--head)}
+.sheet{position:relative;margin:0;justify-self:end;width:100%;max-width:470px}
+.sheet .paper{background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.sheet::before{content:"";position:absolute;inset:16px -16px -16px 16px;border:2px solid var(--gold);border-radius:12px;z-index:-1}
+.slip{position:absolute;left:-24px;bottom:22px;background:var(--card);color:var(--head);border:1px solid var(--line);border-radius:8px;padding:11px 15px;box-shadow:0 14px 30px rgba(16,43,70,.2);display:grid;gap:5px;font-size:13px;font-weight:600;min-width:200px}
+.slip b{font-stretch:115%;font-weight:800;border-bottom:2px solid var(--gold);padding-bottom:5px;margin-bottom:2px;font-size:13px}
+
+/* problems */
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}
+.prob{border-top:3px solid var(--navy);padding-top:14px}
+:root[data-theme=dark] .prob{border-color:var(--gold)}
+.prob p{color:var(--mute);margin-top:6px;font-size:15.5px}
+.close{margin-top:22px;font-weight:600;color:var(--head);max-width:72ch}
+
+/* expertises */
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:26px}
+.sol{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.sol .art{background:var(--paper);border-bottom:1px solid var(--line)}
+.sol .body{padding:20px 24px 24px}
+.sol p{color:var(--mute);margin-top:6px}
+.sol ul{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:7px}
+.sol li{font-size:15.5px}
+
+/* specialties */
+.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:26px}
+.spec{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.spec .art{background:var(--paper);border-bottom:1px solid var(--line);padding:6px 10px}
+.spec .body{padding:16px 18px 18px}
+.spec p{color:var(--mute);font-size:14.5px;margin-top:6px;line-height:1.45}
+.disc{font-size:13.5px;color:var(--mute);margin-top:14px;max-width:80ch}
+
+/* sectors */
+.sectors{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:24px}
+.sec{border-left:3px solid var(--gold);padding:4px 0 4px 14px}
+.sec p{color:var(--mute);font-size:14.5px;margin-top:4px}
+
+/* why */
+.why{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(22px,4vw,52px);margin-top:26px;align-items:start}
+.grid4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.grid4 div{background:var(--card);padding:16px 18px 18px}
+.grid4 strong{display:block;font-stretch:115%;font-size:clamp(24px,2.6vw,30px);font-weight:800;color:var(--head);white-space:nowrap}
+.grid4 b{display:block;font-size:15px;color:var(--head);margin-top:2px}
+.grid4 span{display:block;color:var(--mute);margin-top:4px;font-size:14px;line-height:1.45}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+.ledger{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px 22px}
+.ledger h3{margin-bottom:10px}
+.ledger dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr)}
+.ledger dt,.ledger dd{margin:0;padding:9px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.ledger dt{font-weight:800;color:var(--goldt);padding-right:14px}
+.ledger .tot{border-bottom:0;border-top:2px solid var(--head);font-weight:800;color:var(--head)}
+.ledger p{font-size:13.5px;color:var(--mute);margin-top:10px}
+
+/* method */
+.steps{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;counter-reset:s}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;font-size:14px;margin-bottom:10px}
+.steps p{color:var(--mute);font-size:14.5px;margin-top:5px;line-height:1.45}
+.steps em{display:block;font-style:normal;font-size:14px;font-weight:600;color:var(--goldt);margin-top:7px}
+
+/* harbor */
+.harbor{position:relative;min-height:250px;display:grid;align-items:end;background:#102B46 url(img/harbor.jpg) center/cover no-repeat;color:#fff}
+.harbor::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,25,47,.9) 0%,rgba(10,25,47,.72) 50%,rgba(10,25,47,.38) 100%)}
+.harbor .wrap{position:relative;width:100%}
+.harbor h2{color:#fff;max-width:24ch}
+.harbor p{color:#dbe3ec;max-width:58ch;margin-top:10px}
+
+/* founder */
+.founder{display:grid;grid-template-columns:200px minmax(0,1fr);gap:clamp(22px,4vw,48px);align-items:start}
+.portrait{width:200px;aspect-ratio:4/5;border-radius:12px;background:var(--bg2);border:1px solid var(--line);display:grid;place-items:center;overflow:hidden}
+.portrait span{font-stretch:118%;font-weight:800;font-size:46px;color:var(--head);letter-spacing:.04em}
+.portrait img{width:100%;height:100%;object-fit:cover}
+.kick{font-size:14px;font-weight:700;color:var(--goldt)}
+.founder h2{margin-top:6px}
+.founder p{color:var(--mute);margin-top:12px;max-width:66ch}
+.sig{margin-top:14px;color:var(--head)}.sig b{display:block}
+.ref{margin-top:22px;padding:16px 18px;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+.ref h3{font-size:16px}
+.ref ul{margin:10px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.ref li{font-size:13.5px;border:1px dashed var(--line);border-radius:999px;padding:4px 12px;color:var(--mute)}
+.ref li b{color:var(--goldt);font-weight:700}
+.ref p{margin-top:10px;font-size:13.5px}
+
+/* quote */
+.quote{background:var(--navy);color:#fff}
+.quote .kick{color:#e3c58c}
+.quote h2{color:#fff;margin-top:6px}.quote .lead{color:#c9d4e0}
+form{margin-top:26px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 20px;background:#fff;color:#18232f;border-radius:12px;padding:clamp(18px,3vw,32px)}
+fieldset{border:0;margin:0;padding:0}
+legend,label{font-weight:600;font-size:14.5px}
+label{display:grid;gap:6px}
+small.h{font-weight:400;color:#5a6877;font-size:13px}
+input,select,textarea{font:16px "Archivo",sans-serif;padding:11px 14px;border:1px solid #c7d0da;border-radius:6px;background:#fff;color:#18232f;min-height:48px;width:100%}
+textarea{min-height:96px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:#102B46;outline:2px solid var(--gold);outline-offset:1px}
+.full{grid-column:1/-1}
+.cats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:8px}
+.cats label{display:flex;gap:10px;align-items:center;border:1px solid #c7d0da;border-radius:8px;padding:10px 12px;min-height:52px;cursor:pointer;font-size:14.5px}
+.cats input{width:20px;height:20px;min-height:0;flex:none;accent-color:#102B46}
+.cats label:has(input:checked){border-color:#102B46;background:#f1f4f8;box-shadow:inset 0 0 0 1px #102B46}
+details.tech{border:1px solid #dfe5ec;border-radius:8px;padding:0 14px}
+details.tech summary{cursor:pointer;font-weight:600;font-size:14.5px;min-height:48px;display:flex;align-items:center;color:#102B46}
+.tgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px;padding:4px 0 14px}
+.file{display:flex;align-items:center;gap:12px;flex-wrap:wrap;border:1px dashed #9fb0c2;border-radius:8px;padding:10px 12px}
+.file .pick{font:700 14px "Archivo",sans-serif;background:#102B46;color:#fff;border-radius:6px;padding:0 14px;min-height:42px;display:inline-flex;align-items:center;cursor:pointer}
+.file input:focus-visible+.pick{outline:3px solid var(--gold);outline-offset:2px}
+.file .fn{font-size:14px;color:#4f5d6c;overflow-wrap:anywhere}
+.check{display:flex;gap:12px;align-items:flex-start;font-weight:400;font-size:14px}
+.check input{width:22px;height:22px;min-height:0;flex:none;margin-top:2px;accent-color:#102B46}
+.err{color:#b3261e;font-size:14px;font-weight:600;min-height:1em}
+.send{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.send .btn{border:0}
+.send small{color:#5a6877;font-size:13.5px}
+.ok{display:none;color:#1f6b3a;font-weight:600}
+.hp{position:absolute;left:-9999px}
+.wa{display:none}
+
+/* footer */
+footer{background:#0a1d30;color:#b8c5d3;font-size:15px}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:30px}
+footer .wm b,footer .wm span{color:#fff}
+footer h3{color:#fff;font-size:15px;margin-bottom:10px}
+footer p+p{margin-top:8px}
+.legal{border-top:1px solid #20384f;margin-top:30px;padding-top:18px;display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between;font-size:13.5px}
+.dalal a{color:#e8d3a8;font-weight:700;text-decoration:none}.dalal a:hover{text-decoration:underline}
+
+@media(max-width:1020px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.four,.sectors{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .menu,.hq{display:inline-flex;align-items:center;justify-content:center}.lang{margin-left:auto}
+  nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:6px max(5vw,18px) 12px}
+  nav.open{display:flex}nav a{padding:12px 0;border-bottom:1px solid var(--line);font-size:16px}}
+@media(max-width:780px){.hgrid,.two,.why,.fgrid,.three{grid-template-columns:minmax(0,1fr)}
+  .sheet{justify-self:center;max-width:380px}.sheet::before{inset:10px -8px -8px 10px}.slip{left:8px;bottom:8px}
+  form,.tgrid,.cats{grid-template-columns:minmax(0,1fr)}.founder{grid-template-columns:110px minmax(0,1fr)}.portrait{width:110px}.portrait span{font-size:28px}
+  .harbor::before{background:rgba(10,25,47,.8)}}
+@media(max-width:600px){.hero h1{font-size:34px}.hero .lead{font-size:16.5px}.lead{font-size:16px}
+  .steps{grid-template-columns:minmax(0,1fr)}.steps li{display:grid;grid-template-columns:30px minmax(0,1fr);column-gap:12px;padding:14px}.steps li::before{grid-row:span 3;margin:0}
+  .grid4 div{padding:13px}.grid4 span{font-size:13.5px}.spec .body{padding:12px 14px 14px}.spec p{font-size:13.5px}
+  .wm span{font-size:10px}.brand svg{width:30px;height:34px}.wm b{font-size:14px}}
+@media(max-width:340px){.four,.sectors{grid-template-columns:minmax(0,1fr)}}@media(max-width:400px){.bar{gap:8px}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="cube"><polygon points="50,6 92,30 50,54 8,30" fill="#102B46"/><polygon points="50,20 68,30 50,40 32,30" fill="#fff"/><polygon points="6,36 47,59 47,104 6,81" fill="#102B46"/><polygon points="53,59 94,36 94,81 53,104" fill="#BC944D"/></g>
+    <g id="cubeW"><polygon points="50,6 92,30 50,54 8,30" fill="#fff"/><polygon points="50,20 68,30 50,40 32,30" fill="#102B46"/><polygon points="6,36 47,59 47,104 6,81" fill="#fff"/><polygon points="53,59 94,36 94,81 53,104" fill="#BC944D"/></g>
+    <pattern id="gr" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" style="fill:none;stroke:var(--grid);stroke-width:1"/></pattern>
+    <!-- turbocharger, origin ~ (0,0) size ~ 170x150 -->
+    <g id="turbo">
+      <path style="fill:var(--card);stroke:var(--draw);stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M78 22 a54 54 0 1 1 -1 0z"/>
+      <path style="fill:none;stroke:var(--draw);stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M78 22 H148 V52 H128"/>
+      <path style="fill:var(--card);stroke:var(--draw);stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M140 14 h20 v46 h-20z"/>
+      <circle style="fill:none;stroke:var(--draw);stroke-width:2;stroke-linecap:round;stroke-linejoin:round" cx="78" cy="76" r="34"/>
+      <circle style="fill:none;stroke:var(--gold);stroke-width:2;stroke-linecap:round;stroke-linejoin:round" cx="78" cy="76" r="11"/>
+      <path style="fill:none;stroke:var(--draw);stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M78 42 q10 18 0 23 M112 76 q-18 10 -23 0 M78 110 q-10 -18 0 -23 M44 76 q18 -10 23 0 M102 52 q-6 18 -16 16 M54 100 q6 -18 16 -16 M102 100 q-18 -6 -16 -16 M54 52 q18 6 16 16"/>
+      <path style="fill:var(--card);stroke:var(--draw);stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M8 118 h40 v26 h-40z"/>
+      <path style="fill:none;stroke:var(--gold);stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M48 128 L66 112"/>
+      <circle style="fill:none;stroke:var(--gold);stroke-width:2;stroke-linecap:round;stroke-linejoin:round" cx="68" cy="110" r="3"/>
+      <path style="fill:none;stroke:var(--draw);stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M14 126 h12 M14 134 h20"/>
+    </g>
+    <!-- ECU ~ 150x100 -->
+    <g id="ecu">
+      <path style="fill:var(--card);stroke:var(--draw);stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M10 14 h112 a6 6 0 0 1 6 6 v62 a6 6 0 0 1 -6 6 h-112 a6 6 0 0 1 -6 -6 v-62 a6 6 0 0 1 6 -6z"/>
+      <path style="fill:none;stroke:var(--draw);stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M22 28 h70 M22 38 h70 M22 48 h70 M22 58 h70 M22 68 h70"/>
+      <path style="fill:var(--card);stroke:var(--draw);stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M128 30 h18 v42 h-18z"/>
+      <path style="fill:none;stroke:var(--gold);stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M134 36 v30 M140 36 v30"/>
+      <path style="fill:none;stroke:var(--draw);stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M0 24 h4 M0 78 h4"/>
+      <circle style="fill:var(--gold)" cx="108" cy="30" r="4"/>
+    </g>
+    <!-- injection pump ~ 160x110 -->
+    <g id="pump">
+      <circle style="fill:var(--card);stroke:var(--draw);stroke-width:2;stroke-linecap:round;stroke-linejoin:round" cx="28" cy="66" r="24"/><circle style="fill:none;stroke:var(--gold);stroke-width:2;stroke-linecap:round;stroke-linejoin:round" cx="28" cy="66" r="7"/>
+      <path style="fill:var(--card);stroke:var(--draw);stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M52 44 h92 v48 h-92z"/>
+      <path style="fill:var(--card);stroke:var(--draw);stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M64 26 h68 v18 h-68z"/>
+      <path style="fill:none;stroke:var(--draw);stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M74 26 v-14 h8 v14 M92 26 v-14 h8 v14 M110 26 v-14 h8 v14"/>
+      <path style="fill:none;stroke:var(--gold);stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M78 12 q0 -10 30 -10 h40 M96 12 q0 -6 20 -6 h32 M114 12 v-4 h34"/>
+      <path style="fill:none;stroke:var(--draw);stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M64 60 h56 M64 74 h40"/>
+      <circle style="fill:var(--gold)" cx="132" cy="80" r="4"/>
+    </g>
+    <!-- hydraulic gear pump ~ 150x100 -->
+    <g id="hyd">
+      <path style="fill:var(--card);stroke:var(--draw);stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M20 18 h100 a14 14 0 0 1 14 14 v40 a14 14 0 0 1 -14 14 h-100 a14 14 0 0 1 -14 -14 v-40 a14 14 0 0 1 14 -14z"/>
+      <circle style="fill:none;stroke:var(--draw);stroke-width:2;stroke-linecap:round;stroke-linejoin:round" cx="54" cy="52" r="22" stroke-dasharray="5 4"/><circle style="fill:none;stroke:var(--draw);stroke-width:2;stroke-linecap:round;stroke-linejoin:round" cx="92" cy="52" r="22" stroke-dasharray="5 4"/>
+      <circle style="fill:none;stroke:var(--gold);stroke-width:2;stroke-linecap:round;stroke-linejoin:round" cx="54" cy="52" r="5"/><circle style="fill:none;stroke:var(--gold);stroke-width:2;stroke-linecap:round;stroke-linejoin:round" cx="92" cy="52" r="5"/>
+      <path style="fill:var(--card);stroke:var(--draw);stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M64 0 h18 v18 h-18z M64 86 h18 v14 h-18z"/>
+      <path style="fill:none;stroke:var(--gold);stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M134 52 h16"/>
+    </g>
+    <!-- gears / transmission ~ 150x100 -->
+    <g id="gears">
+      <circle style="fill:var(--card);stroke:var(--draw);stroke-width:2;stroke-linecap:round;stroke-linejoin:round" cx="50" cy="52" r="38" stroke-dasharray="7 5"/><circle style="fill:none;stroke:var(--draw);stroke-width:2;stroke-linecap:round;stroke-linejoin:round" cx="50" cy="52" r="26"/><circle style="fill:none;stroke:var(--gold);stroke-width:2;stroke-linecap:round;stroke-linejoin:round" cx="50" cy="52" r="8"/>
+      <circle style="fill:var(--card);stroke:var(--draw);stroke-width:2;stroke-linecap:round;stroke-linejoin:round" cx="110" cy="40" r="26" stroke-dasharray="6 4"/><circle style="fill:none;stroke:var(--draw);stroke-width:2;stroke-linecap:round;stroke-linejoin:round" cx="110" cy="40" r="16"/><circle style="fill:none;stroke:var(--gold);stroke-width:2;stroke-linecap:round;stroke-linejoin:round" cx="110" cy="40" r="6"/>
+      <path style="fill:none;stroke:var(--draw);stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M0 52 h12 M88 52 h0 M136 40 h14"/>
+    </g>
+  </defs>
+</svg>
+
+<header>
+  <div class="bar">
+    <a class="brand" href="#top" aria-label="Senegal Corporate Supply">
+      <svg viewBox="0 0 100 110" aria-hidden="true"><use href="#cube"/></svg>
+      <span class="wm"><b>SENEGAL</b><span>CORPORATE SUPPLY</span></span>
+    </a>
+    <nav id="nav" aria-label="Navigation">
+      <a href="#expertises" data-fr="Expertises" data-en="Expertise">Expertises</a>
+      <a href="#pieces" data-fr="Pièces" data-en="Parts">Pièces</a>
+      <a href="#methode" data-fr="Méthode" data-en="Approach">Méthode</a>
+      <a href="#fondateur" data-fr="Qui sommes-nous" data-en="About">Qui sommes-nous</a>
+      <a href="#devis" data-fr="Demande de devis" data-en="Request a quote">Demande de devis</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Langue / Language">
+      <button type="button" id="b-fr" aria-pressed="true">FR</button>
+      <button type="button" id="b-en" aria-pressed="false">EN</button>
+    </div>
+    <a class="hq" href="#devis" data-fr="Devis" data-en="Quote">Devis</a>
+    <button class="menu" type="button" id="menu" aria-expanded="false" aria-controls="nav"><span class="sr" data-fr="Menu" data-en="Menu">Menu</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+<section class="band hero">
+  <div class="wrap hgrid">
+    <div>
+      <p class="tag" data-fr="Expertise internationale. Engagement local." data-en="International expertise. Local commitment.">Expertise internationale. Engagement local.</p>
+      <h1 data-fr="Vos opérations ne peuvent pas attendre." data-en="Your operations can't wait.">Vos opérations ne peuvent pas attendre.</h1>
+      <p class="lead" data-fr="Lorsque vos fournisseurs habituels n'ont pas la bonne référence, SCS recherche la solution adaptée à vos exigences techniques, budgétaires et opérationnelles." data-en="When your usual suppliers don't have the right part, SCS sources a solution that fits your technical, budget and operational requirements.">Lorsque vos fournisseurs habituels n'ont pas la bonne référence, SCS recherche la solution adaptée à vos exigences techniques, budgétaires et opérationnelles.</p>
+      <div class="cta">
+        <a class="btn gold" href="#devis"><span data-fr="Soumettre ma demande" data-en="Submit my request">Soumettre ma demande</span> →</a>
+        <a class="btn line" href="#methode" data-fr="Notre méthode" data-en="Our approach">Notre méthode</a>
+      </div>
+      <p class="micro" data-fr="Dakar, Sénégal · Pré-lancement 2027 — accusé de réception visé sous 4 h ouvrées." data-en="Dakar, Senegal · Pre-launch 2027 — acknowledgment targeted within 4 business hours.">Dakar, Sénégal · Pré-lancement 2027 — accusé de réception visé sous 4 h ouvrées.</p>
+      <ul class="trust">
+        <li class="ck" data-fr="Référence technique vérifiée" data-en="Technical reference verified">Référence technique vérifiée</li>
+        <li class="ck" data-fr="Source documentée" data-en="Documented source">Source documentée</li>
+        <li class="ck" data-fr="Coût rendu Dakar" data-en="Landed cost in Dakar">Coût rendu Dakar</li>
+      </ul>
+    </div>
+    <figure class="sheet" aria-hidden="true">
+      <div class="paper">
+        <svg class="draw" viewBox="0 0 460 400">
+          <rect width="460" height="400" fill="url(#gr)"/>
+          <g transform="translate(30,82) scale(1.25)"><use href="#turbo"/></g>
+          <g transform="translate(262,34)"><use href="#ecu"/></g>
+          <g transform="translate(276,206) scale(1.05)"><use href="#pump"/></g>
+          <path class="d" d="M36 70 H220 M36 64 v12 M220 64 v12"/>
+          <text x="40" y="58" data-fr="Turbocompresseur" data-en="Turbocharger">Turbocompresseur</text>
+          <text x="262" y="142" data-fr="Calculateur moteur (ECU)" data-en="Engine control unit (ECU)">Calculateur moteur (ECU)</text>
+          <text x="282" y="336" data-fr="Pompe haute pression" data-en="High-pressure pump">Pompe haute pression</text>
+          <text x="420" y="390" text-anchor="end">SCS · REF —</text>
+        </svg>
+      </div>
+      <div class="slip">
+        <b>APPROVISIONNEMENT · SCS</b>
+        <span class="ck" data-fr="Référence technique identifiée" data-en="Technical reference identified">Référence technique identifiée</span>
+        <span class="ck" data-fr="Sources qualifiées comparées*" data-en="Qualified sources compared*">Sources qualifiées comparées*</span>
+        <span class="ck" data-fr="Devis détaillé rendu Dakar" data-en="Detailed landed quote, Dakar">Devis détaillé rendu Dakar</span>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap">
+    <h2 data-fr="Une pièce manquante ne devrait jamais ralentir toute votre entreprise." data-en="A missing part should never slow down your whole business.">Une pièce manquante ne devrait jamais ralentir toute votre entreprise.</h2>
+    <div class="three">
+      <div class="prob"><h3 data-fr="Un équipement immobilisé" data-en="Equipment off the road">Un équipement immobilisé</h3><p data-fr="Chaque journée d'arrêt pèse sur votre productivité, vos livraisons et vos revenus." data-en="Every day of downtime weighs on your productivity, deliveries and revenue.">Chaque journée d'arrêt pèse sur votre productivité, vos livraisons et vos revenus.</p></div>
+      <div class="prob"><h3 data-fr="Une référence incorrecte" data-en="The wrong part number">Une référence incorrecte</h3><p data-fr="Une erreur de commande, c'est un fret payé deux fois et des semaines perdues." data-en="An ordering error means freight paid twice and weeks lost.">Une erreur de commande, c'est un fret payé deux fois et des semaines perdues.</p></div>
+      <div class="prob"><h3 data-fr="Des coûts imprévus" data-en="Unexpected costs">Des coûts imprévus</h3><p data-fr="Transport, droits et frais ajoutés en cours de route font dérailler votre budget." data-en="Freight, duties and fees added along the way derail your budget.">Transport, droits et frais ajoutés en cours de route font dérailler votre budget.</p></div>
+    </div>
+    <p class="close" data-fr="SCS ne vous demande pas de changer de fournisseurs : nous intervenons en complément, là où la bonne référence manque." data-en="SCS doesn't ask you to replace your suppliers: we step in alongside them, where the right part is missing.">SCS ne vous demande pas de changer de fournisseurs : nous intervenons en complément, là où la bonne référence manque.</p>
+  </div>
+</section>
+
+<section class="band" id="expertises">
+  <div class="wrap">
+    <h2 data-fr="Deux expertises, un seul interlocuteur" data-en="Two specialties, one point of contact">Deux expertises, un seul interlocuteur</h2>
+    <div class="two">
+      <article class="sol">
+        <div class="art" aria-hidden="true">
+          <svg class="draw" viewBox="0 0 460 170">
+            <rect width="460" height="170" fill="url(#gr)"/>
+            <path class="s f" d="M24 120 V96 h60 l22 -26 h58 l18 26 h70 v24z"/>
+            <path class="s" d="M112 76 h48 l12 20 h-60z"/>
+            <circle class="s f" cx="70" cy="122" r="16"/><circle class="g" cx="70" cy="122" r="5"/>
+            <circle class="s f" cx="210" cy="122" r="16"/><circle class="g" cx="210" cy="122" r="5"/>
+            <path class="s f" d="M268 122 V52 h96 v70z"/>
+            <path class="s f" d="M364 122 V74 h36 l26 24 v24z"/>
+            <path class="s" d="M372 82 h26 l16 16 h-42z"/>
+            <circle class="s f" cx="300" cy="124" r="15"/><circle class="g" cx="300" cy="124" r="5"/>
+            <circle class="s f" cx="400" cy="124" r="15"/><circle class="g" cx="400" cy="124" r="5"/>
+            <path class="d" d="M10 142 H450"/>
+          </svg>
+        </div>
+        <div class="body">
+          <h3 data-fr="Pièces & maintenance de flottes" data-en="Fleet parts & maintenance">Pièces & maintenance de flottes</h3>
+          <p data-fr="Pick-up et 4×4, utilitaires, poids lourds et engins — des pièces d'entretien aux composants techniques, sur commande confirmée." data-en="Pick-ups and 4×4s, vans, heavy trucks and equipment — from service parts to technical components, against confirmed orders.">Pick-up et 4×4, utilitaires, poids lourds et engins — des pièces d'entretien aux composants techniques, sur commande confirmée.</p>
+          <ul>
+            <li class="ck" data-fr="Identification par VIN, référence ou photo avant toute commande" data-en="Identification by VIN, part number or photo before any order">Identification par VIN, référence ou photo avant toute commande</li>
+            <li class="ck" data-fr="Pièces d'origine sur demande ; alternatives qualifiées seulement avec votre accord écrit" data-en="OEM parts on request; qualified alternatives only with your written approval">Pièces d'origine sur demande ; alternatives qualifiées seulement avec votre accord écrit</li>
+            <li class="ck" data-fr="Traitement prioritaire des véhicules immobilisés" data-en="Priority handling for vehicles off the road">Traitement prioritaire des véhicules immobilisés</li>
+          </ul>
+        </div>
+      </article>
+      <article class="sol">
+        <div class="art" aria-hidden="true">
+          <svg class="draw" viewBox="0 0 460 170">
+            <rect width="460" height="170" fill="url(#gr)"/>
+            <path class="g" d="M70 54 Q200 0 330 92" stroke-dasharray="5 6"/>
+            <path class="g" d="M90 128 Q210 150 330 100" stroke-dasharray="5 6"/>
+            <path class="g" d="M250 40 Q300 50 330 92" stroke-dasharray="5 6"/>
+            <circle class="s f" cx="70" cy="54" r="9"/><circle class="s f" cx="90" cy="128" r="9"/><circle class="s f" cx="250" cy="40" r="9"/>
+            <text x="58" y="34" data-fr="Amérique du Nord" data-en="North America">Amérique du Nord</text>
+            <text x="230" y="22" data-fr="Europe" data-en="Europe">Europe</text>
+            <text x="74" y="156" data-fr="Marché local" data-en="Local market">Marché local</text>
+            <g transform="translate(316,62)"><path class="gf" d="M18 0 a18 18 0 0 1 18 18 c0 14 -18 34 -18 34 s-18 -20 -18 -34 a18 18 0 0 1 18 -18z"/><circle cx="18" cy="18" r="6" fill="#fff"/></g>
+            <text x="360" y="88" style="font-weight:800;fill:var(--draw)">Dakar</text>
+          </svg>
+        </div>
+        <div class="body">
+          <h3 data-fr="Sourcing international" data-en="International sourcing">Sourcing international</h3>
+          <p data-fr="Références difficiles et composants introuvables localement, recherchés auprès de fournisseurs qualifiés." data-en="Hard-to-find references and components not available locally, sourced from qualified suppliers.">Références difficiles et composants introuvables localement, recherchés auprès de fournisseurs qualifiés.</p>
+          <ul>
+            <li class="ck" data-fr="Marchés local, européen et nord-américain comparés lorsque possible" data-en="Local, European and North American markets compared where possible">Marchés local, européen et nord-américain comparés lorsque possible</li>
+            <li class="ck" data-fr="Fournisseurs vérifiés : statut légal, garantie, conditions écrites" data-en="Verified suppliers: legal status, warranty, written terms">Fournisseurs vérifiés : statut légal, garantie, conditions écrites</li>
+            <li class="ck" data-fr="Suivi jusqu'à la livraison signée à Dakar" data-en="Tracked through to signed delivery in Dakar">Suivi jusqu'à la livraison signée à Dakar</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="pieces">
+  <div class="wrap">
+    <h2 data-fr="Des pièces courantes aux références les plus complexes" data-en="From routine parts to the most complex references">Des pièces courantes aux références les plus complexes</h2>
+    <p class="lead" data-fr="Nous recherchons les composants nécessaires à la maintenance et à la continuité opérationnelle de vos véhicules et équipements, selon vos spécifications techniques." data-en="We source the components needed to maintain your vehicles and equipment and keep them running, to your technical specifications.">Nous recherchons les composants nécessaires à la maintenance et à la continuité opérationnelle de vos véhicules et équipements, selon vos spécifications techniques.</p>
+    <div class="four">
+      <article class="spec"><div class="art" aria-hidden="true"><svg class="draw" viewBox="0 0 170 120"><rect width="170" height="120" fill="url(#gr)"/><g transform="translate(18,6) scale(.7)"><use href="#pump"/></g></svg></div><div class="body"><h3 data-fr="Injection & motorisation" data-en="Injection & engine">Injection & motorisation</h3><p data-fr="Pompes haute pression, injecteurs, turbocompresseurs." data-en="High-pressure pumps, injectors, turbochargers.">Pompes haute pression, injecteurs, turbocompresseurs.</p></div></article>
+      <article class="spec"><div class="art" aria-hidden="true"><svg class="draw" viewBox="0 0 170 120"><rect width="170" height="120" fill="url(#gr)"/><g transform="translate(14,14)"><use href="#ecu"/></g></svg></div><div class="body"><h3 data-fr="Électronique & calculateurs" data-en="Electronics & control units">Électronique & calculateurs</h3><p data-fr="Calculateurs moteur, capteurs, faisceaux et modules électroniques." data-en="Engine control units, sensors, harnesses and electronic modules.">Calculateurs moteur, capteurs, faisceaux et modules électroniques.</p></div></article>
+      <article class="spec"><div class="art" aria-hidden="true"><svg class="draw" viewBox="0 0 170 120"><rect width="170" height="120" fill="url(#gr)"/><g transform="translate(10,8)"><use href="#gears"/></g></svg></div><div class="body"><h3 data-fr="Transmission & motricité" data-en="Transmission & drivetrain">Transmission & motricité</h3><p data-fr="Composants de transmission, différentiels et éléments spécialisés." data-en="Transmission components, differentials and specialist parts.">Composants de transmission, différentiels et éléments spécialisés.</p></div></article>
+      <article class="spec"><div class="art" aria-hidden="true"><svg class="draw" viewBox="0 0 170 120"><rect width="170" height="120" fill="url(#gr)"/><g transform="translate(10,10)"><use href="#hyd"/></g></svg></div><div class="body"><h3 data-fr="Hydraulique & équipements" data-en="Hydraulics & equipment">Hydraulique & équipements</h3><p data-fr="Pompes hydrauliques, distributeurs et composants pour engins." data-en="Hydraulic pumps, control valves and components for heavy equipment.">Pompes hydrauliques, distributeurs et composants pour engins.</p></div></article>
+    </div>
+    <p class="disc" data-fr="Capacités de recherche sur demande, sous réserve de disponibilité fournisseur et de validation technique — pas de stock permanent. Pièces d'origine ou alternatives qualifiées après validation de vos spécifications." data-en="Sourcing capabilities on request, subject to supplier availability and technical validation — no standing stock. OEM parts or qualified alternatives after your specifications are validated.">Capacités de recherche sur demande, sous réserve de disponibilité fournisseur et de validation technique — pas de stock permanent. Pièces d'origine ou alternatives qualifiées après validation de vos spécifications.</p>
+    <div class="sectors">
+      <div class="sec"><h3 data-fr="Transport & logistique" data-en="Transport & logistics">Transport & logistique</h3><p data-fr="Moins d'immobilisation, pièces urgentes." data-en="Less downtime, urgent parts.">Moins d'immobilisation, pièces urgentes.</p></div>
+      <div class="sec"><h3 data-fr="Mines & BTP" data-en="Mining & construction">Mines & BTP</h3><p data-fr="Références difficiles, délais annoncés." data-en="Hard-to-find parts, stated lead times.">Références difficiles, délais annoncés.</p></div>
+      <div class="sec"><h3 data-fr="Industries & grandes flottes" data-en="Industry & large fleets">Industries & grandes flottes</h3><p data-fr="Réapprovisionnement et conformité." data-en="Replenishment and compliance.">Réapprovisionnement et conformité.</p></div>
+      <div class="sec"><h3 data-fr="Institutions & ONG" data-en="Institutions & NGOs">Institutions & ONG</h3><p data-fr="Traçabilité et pièces justificatives." data-en="Traceability and supporting documents.">Traçabilité et pièces justificatives.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2 data-fr="Pourquoi SCS" data-en="Why SCS">Pourquoi SCS</h2>
+    <div class="why">
+      <div>
+        <div class="grid4">
+          <div><strong>4 h</strong><b data-fr="Accusé de réception" data-en="Acknowledgment">Accusé de réception</b><span data-fr="Votre demande est prise en charge rapidement par un interlocuteur." data-en="Your request is picked up quickly by a named contact.">Votre demande est prise en charge rapidement par un interlocuteur.</span></div>
+          <div><strong>100 %</strong><b data-fr="Source documentée" data-en="Documented source">Source documentée</b><span data-fr="Fournisseur identifié et facture traçable, aucune substitution sans accord." data-en="Identified supplier and traceable invoice, no substitution without approval.">Fournisseur identifié et facture traçable, aucune substitution sans accord.</span></div>
+          <div><strong>VIN</strong><b data-fr="Compatibilité vérifiée" data-en="Fit verified">Compatibilité vérifiée</b><span data-fr="La bonne pièce dès la première commande." data-en="The right part on the first order.">La bonne pièce dès la première commande.</span></div>
+          <div><strong data-fr="Facture" data-en="Invoice">Facture</strong><b data-fr="Livraison documentée" data-en="Documented delivery">Livraison documentée</b><span data-fr="Facture conforme et bon de livraison signé pour votre comptabilité." data-en="Compliant invoice and signed delivery note for your accounts.">Facture conforme et bon de livraison signé pour votre comptabilité.</span></div>
+        </div>
+        <p class="note" data-fr="Objectifs proposés. Le délai de 4 h concerne la première réponse, pas le devis ni la disponibilité. La traçabilité porte sur le fournisseur ; le pays de fabrication est indiqué lorsqu'il est connu." data-en="Proposed targets. The 4-hour window covers the first response, not the quote or availability. Traceability covers the supplier; the country of manufacture is stated when known.">Objectifs proposés. Le délai de 4 h concerne la première réponse, pas le devis ni la disponibilité. La traçabilité porte sur le fournisseur ; le pays de fabrication est indiqué lorsqu'il est connu.</p>
+      </div>
+      <div class="ledger">
+        <h3 data-fr="Ce que comprend un coût rendu Dakar" data-en="What a landed cost in Dakar includes">Ce que comprend un coût rendu Dakar</h3>
+        <dl>
+          <dt>1</dt><dd data-fr="Prix de la pièce chez le fournisseur" data-en="Part price at the supplier">Prix de la pièce chez le fournisseur</dd>
+          <dt>2</dt><dd data-fr="Fret et assurance jusqu'à Dakar" data-en="Freight and insurance to Dakar">Fret et assurance jusqu'à Dakar</dd>
+          <dt>3</dt><dd data-fr="Droits, taxes et TVA selon le code douanier" data-en="Duties, taxes and VAT per customs code">Droits, taxes et TVA selon le code douanier</dd>
+          <dt>4</dt><dd data-fr="Transit, manutention et livraison locale" data-en="Clearing, handling and local delivery">Transit, manutention et livraison locale</dd>
+          <dt class="tot">=</dt><dd class="tot" data-fr="Un prix total écrit, avant votre commande" data-en="One written total price, before you order">Un prix total écrit, avant votre commande</dd>
+        </dl>
+        <p data-fr="Chaque devis indique sa durée de validité et le délai annoncé." data-en="Each quote states its validity period and lead time.">Chaque devis indique sa durée de validité et le délai annoncé.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="methode">
+  <div class="wrap">
+    <h2 data-fr="Notre méthode, de la demande à la facture" data-en="Our process, from request to invoice">Notre méthode, de la demande à la facture</h2>
+    <ol class="steps">
+      <li><h3 data-fr="Demande" data-en="Request">Demande</h3><p data-fr="Description, photo, liste ou référence." data-en="Description, photo, list or part number.">Description, photo, liste ou référence.</p><em data-fr="Vous : pas besoin de connaître la référence" data-en="You: no need to know the part number">Vous : pas besoin de connaître la référence</em></li>
+      <li><h3 data-fr="Sourcing" data-en="Sourcing">Sourcing</h3><p data-fr="Sources qualifiées comparées lorsque possible." data-en="Qualified sources compared where possible.">Sources qualifiées comparées lorsque possible.</p><em data-fr="Vous obtenez : le meilleur compromis prix-délai" data-en="You get: the best price/lead-time balance">Vous obtenez : le meilleur compromis prix-délai</em></li>
+      <li><h3 data-fr="Devis" data-en="Quote">Devis</h3><p data-fr="Coût rendu, délai, validité, conditions." data-en="Landed cost, lead time, validity, terms.">Coût rendu, délai, validité, conditions.</p><em data-fr="Vous obtenez : un prix total écrit" data-en="You get: one written total price">Vous obtenez : un prix total écrit</em></li>
+      <li><h3 data-fr="Exécution" data-en="Fulfillment">Exécution</h3><p data-fr="Achat, puis transit par un transitaire agréé indépendant." data-en="Purchase, then clearing by an independent licensed forwarder.">Achat, puis transit par un transitaire agréé indépendant.</p><em data-fr="Vous obtenez : un suivi à chaque étape" data-en="You get: updates at every stage">Vous obtenez : un suivi à chaque étape</em></li>
+      <li><h3 data-fr="Livraison" data-en="Delivery">Livraison</h3><p data-fr="Contrôle, bon de livraison signé, facture conforme." data-en="Inspection, signed delivery note, compliant invoice.">Contrôle, bon de livraison signé, facture conforme.</p><em data-fr="Vous obtenez : un dossier complet" data-en="You get: a complete paper trail">Vous obtenez : un dossier complet</em></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band harbor" aria-label="Dakar">
+  <div class="wrap">
+    <h2 data-fr="Le monde comme source, Dakar comme destination" data-en="The world as our source, Dakar as the destination">Le monde comme source, Dakar comme destination</h2>
+    <p data-fr="Le VIN et les spécifications de votre marché priment toujours sur le prix : de nombreuses configurations au Sénégal diffèrent des modèles européens ou nord-américains." data-en="Your VIN and market specifications always come before price: many vehicle configurations in Senegal differ from European or North American models.">Le VIN et les spécifications de votre marché priment toujours sur le prix : de nombreuses configurations au Sénégal diffèrent des modèles européens ou nord-américains.</p>
+  </div>
+</section>
+
+<section class="band" id="fondateur">
+  <div class="wrap founder">
+    <!-- Remplacer par la photo du fondateur : <img src="img/fondateur.jpg" alt="Pape Alioune Sène"> -->
+    <div class="portrait" id="portrait"><span aria-hidden="true">PAS</span></div>
+    <div>
+      <span class="kick" data-fr="Qui sommes-nous" data-en="About us">Qui sommes-nous</span>
+      <h2 data-fr="Une expertise internationale au service des entreprises sénégalaises" data-en="International expertise for Senegalese businesses">Une expertise internationale au service des entreprises sénégalaises</h2>
+      <p data-fr="Senegal Corporate Supply est une nouvelle entreprise, née d'une conviction : les entreprises sénégalaises doivent pouvoir compter sur des approvisionnements fiables, transparents et adaptés à leurs exigences opérationnelles." data-en="Senegal Corporate Supply is a new company, founded on a conviction: Senegalese businesses deserve supply they can rely on — dependable, transparent and suited to their operational needs.">Senegal Corporate Supply est une nouvelle entreprise, née d'une conviction : les entreprises sénégalaises doivent pouvoir compter sur des approvisionnements fiables, transparents et adaptés à leurs exigences opérationnelles.</p>
+      <p data-fr="Son fondateur, Pape Alioune Sène, apporte plus de quinze ans d'expérience professionnelle en Amérique du Nord dans les pièces et services automobiles, la logistique des pièces, l'analyse de performance et la business intelligence. Cette expérience est la sienne ; SCS démarrera son activité commerciale en 2027." data-en="Its founder, Pape Alioune Sène, brings more than fifteen years of professional experience in North America in automotive parts and service, parts logistics, performance analysis and business intelligence. That experience is his own; SCS begins trading in 2027.">Son fondateur, Pape Alioune Sène, apporte plus de quinze ans d'expérience professionnelle en Amérique du Nord dans les pièces et services automobiles, la logistique des pièces, l'analyse de performance et la business intelligence. Cette expérience est la sienne ; SCS démarrera son activité commerciale en 2027.</p>
+      <p class="sig"><b>Pape Alioune Sène</b><span data-fr="Fondateur — Senegal Corporate Supply" data-en="Founder — Senegal Corporate Supply">Fondateur — Senegal Corporate Supply</span></p>
+      <div class="ref">
+        <h3 data-fr="Référencement fournisseur" data-en="Supplier registration">Référencement fournisseur</h3>
+        <ul>
+          <li>RCCM & NINEA · <b data-fr="en préparation" data-en="in preparation">en préparation</b></li>
+          <li><span data-fr="Facture normalisée" data-en="Standard tax invoice">Facture normalisée</span> · <b data-fr="en préparation" data-en="in preparation">en préparation</b></li>
+          <li><span data-fr="Conditions générales de vente" data-en="Terms of sale">Conditions générales de vente</span> · <b data-fr="en préparation" data-en="in preparation">en préparation</b></li>
+          <li><span data-fr="Retours et garantie" data-en="Returns & warranty">Retours et garantie</span> · <b data-fr="en préparation" data-en="in preparation">en préparation</b></li>
+          <li><span data-fr="Présentation FR/EN" data-en="FR/EN company profile">Présentation FR/EN</span> · <b data-fr="en préparation" data-en="in preparation">en préparation</b></li>
+        </ul>
+        <p data-fr="Ces documents seront transmis sur demande dès la constitution de la société." data-en="These documents will be provided on request once the company is incorporated.">Ces documents seront transmis sur demande dès la constitution de la société.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band quote" id="devis">
+  <div class="wrap">
+    <span class="kick" data-fr="Confiez-nous votre prochaine recherche de pièce" data-en="Trust us with your next parts search">Confiez-nous votre prochaine recherche de pièce</span>
+    <h2 data-fr="Une référence complexe, un équipement immobilisé ou un achat urgent ?" data-en="A complex reference, equipment off the road or an urgent purchase?">Une référence complexe, un équipement immobilisé ou un achat urgent ?</h2>
+    <p class="lead" data-fr="Transmettez-nous votre besoin et découvrez notre approche. Une description ou une photo suffit : nous vous répondons avec une offre détaillée, sans engagement d'achat." data-en="Send us your need and see how we work. A description or a photo is enough: we reply with a detailed offer, with no obligation to buy.">Transmettez-nous votre besoin et découvrez notre approche. Une description ou une photo suffit : nous vous répondons avec une offre détaillée, sans engagement d'achat.</p>
+    <form id="rfq" name="rfq" method="POST" action="/merci.html" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data" novalidate>
+      <input type="hidden" name="form-name" value="rfq">
+      <input type="hidden" name="reference" id="f-ref">
+      <input type="hidden" name="langue" id="f-lang" value="fr">
+      <p class="hp"><label>Ne pas remplir <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+
+      <fieldset class="full">
+        <legend data-fr="Type de demande *" data-en="Request type *">Type de demande *</legend>
+        <div class="cats">
+          <label><input type="radio" name="categorie" value="auto-flottes" required><span data-fr="Pièces automobiles et flottes" data-en="Vehicle & fleet parts">Pièces automobiles et flottes</span></label>
+          <label><input type="radio" name="categorie" value="industriel"><span data-fr="Équipements et composants industriels" data-en="Industrial equipment & components">Équipements et composants industriels</span></label>
+          <label><input type="radio" name="categorie" value="multiple"><span data-fr="Demande d'approvisionnement multiple" data-en="Multi-item sourcing request">Demande d'approvisionnement multiple</span></label>
+        </div>
+      </fieldset>
+
+      <label><span data-fr="Entreprise *" data-en="Company *">Entreprise *</span><input name="entreprise" id="f-co" required autocomplete="organization"></label>
+      <label><span data-fr="Nom du contact *" data-en="Contact name *">Nom du contact *</span><input name="nom" id="f-name" required autocomplete="name"></label>
+      <label><span data-fr="E-mail professionnel" data-en="Work email">E-mail professionnel</span><input type="email" name="email" id="f-mail" autocomplete="email"></label>
+      <label><span data-fr="Téléphone / WhatsApp" data-en="Phone / WhatsApp">Téléphone / WhatsApp</span><input type="tel" name="telephone" id="f-tel" autocomplete="tel" placeholder="+221"></label>
+      <p class="full h" style="margin-top:-6px"><small class="h" data-fr="Indiquez au moins un moyen de contact." data-en="Provide at least one contact method.">Indiquez au moins un moyen de contact.</small></p>
+
+      <label class="full"><span data-fr="Votre besoin" data-en="What you need">Votre besoin</span><small class="h" id="desc-h" data-fr="Décrivez la pièce ou l'équipement, ou joignez simplement une photo ou votre liste." data-en="Describe the part or equipment, or simply attach a photo or your list.">Décrivez la pièce ou l'équipement, ou joignez simplement une photo ou votre liste.</small><textarea name="besoin" id="f-msg"></textarea></label>
+
+      <div class="full">
+        <span style="font-weight:600;font-size:14.5px" data-fr="Pièces jointes (jusqu'à 2 fichiers, 8 Mo au total)" data-en="Attachments (up to 2 files, 8 MB total)">Pièces jointes (jusqu'à 2 fichiers, 8 Mo au total)</span>
+        <div style="display:grid;gap:10px;margin-top:6px">
+          <div class="file"><input class="sr" type="file" name="piece_jointe_1" id="f-file1" accept=".pdf,.jpg,.jpeg,.png,.webp,.heic,.xlsx,.xls,.csv"><label class="pick" for="f-file1" data-fr="Choisir un fichier" data-en="Choose a file">Choisir un fichier</label><span class="fn" id="fn1" data-empty="1">Aucun fichier sélectionné</span></div>
+          <div class="file"><input class="sr" type="file" name="piece_jointe_2" id="f-file2" accept=".pdf,.jpg,.jpeg,.png,.webp,.heic,.xlsx,.xls,.csv"><label class="pick" for="f-file2" data-fr="Choisir un fichier" data-en="Choose a file">Choisir un fichier</label><span class="fn" id="fn2" data-empty="1">Aucun fichier sélectionné</span></div>
+        </div>
+        <small class="h" data-fr="Photo de la plaque VIN ou de la pièce, carte grise, liste d'achat ou demande de prix (PDF, image, Excel)." data-en="Photo of the VIN plate or part, registration card, purchase list or RFQ (PDF, image, Excel).">Photo de la plaque VIN ou de la pièce, carte grise, liste d'achat ou demande de prix (PDF, image, Excel).</small>
+      </div>
+
+      <details class="tech full">
+        <summary data-fr="Ajouter des informations techniques (facultatif)" data-en="Add technical details (optional)">Ajouter des informations techniques (facultatif)</summary>
+        <div class="tgrid">
+          <label><span id="l-model" data-fr="Véhicule ou équipement (marque, modèle, année)" data-en="Vehicle or equipment (make, model, year)">Véhicule ou équipement (marque, modèle, année)</span><input name="modele" id="f-model"></label>
+          <label><span data-fr="VIN / numéro de série" data-en="VIN / serial number">VIN / numéro de série</span><input name="vin" id="f-vin"></label>
+          <label><span data-fr="Référence pièce" data-en="Part number">Référence pièce</span><input name="reference_piece" id="f-pn"></label>
+          <label><span data-fr="Quantité" data-en="Quantity">Quantité</span><input type="number" min="1" name="quantite" id="f-qty" inputmode="numeric"></label>
+        </div>
+      </details>
+
+      <label><span data-fr="Urgence" data-en="Urgency">Urgence</span>
+        <select name="urgence" id="f-urg">
+          <option value="" data-fr="— Choisir —" data-en="— Select —">— Choisir —</option>
+          <option value="immobilise" data-fr="Véhicule ou équipement immobilisé" data-en="Vehicle or equipment off the road">Véhicule ou équipement immobilisé</option>
+          <option value="2-semaines" data-fr="Sous 2 semaines" data-en="Within 2 weeks">Sous 2 semaines</option>
+          <option value="planifie" data-fr="Maintenance planifiée" data-en="Planned maintenance">Maintenance planifiée</option>
+        </select></label>
+      <label><span data-fr="Date de livraison souhaitée" data-en="Preferred delivery date">Date de livraison souhaitée</span><input type="date" name="date_souhaitee" id="f-date"></label>
+      <label class="full"><span data-fr="Lieu de livraison" data-en="Delivery location">Lieu de livraison</span><input name="destination" id="f-dest" data-fr-ph="Ex. : Dakar, Diamniadio, Thiès, site minier…" data-en-ph="E.g. Dakar, Diamniadio, Thiès, mine site…" placeholder="Ex. : Dakar, Diamniadio, Thiès, site minier…"></label>
+
+      <label class="check full"><input type="checkbox" name="consentement" id="f-ok" required><span data-fr="J'accepte que SCS traite ces informations pour répondre à ma demande. Les détails techniques nécessaires peuvent être transmis à des fournisseurs ou prestataires autorisés pour identifier la pièce ; mes coordonnées ne sont ni vendues ni utilisées à d'autres fins." data-en="I agree that SCS may process this information to answer my request. Necessary technical details may be shared with authorized suppliers or service providers to identify the part; my contact details are never sold or used for other purposes.">J'accepte que SCS traite ces informations pour répondre à ma demande. Les détails techniques nécessaires peuvent être transmis à des fournisseurs ou prestataires autorisés pour identifier la pièce ; mes coordonnées ne sont ni vendues ni utilisées à d'autres fins.</span></label>
+
+      <p class="err full" id="err" role="alert"></p>
+      <div class="send full">
+        <button class="btn gold" type="submit"><span data-fr="Soumettre ma demande" data-en="Submit my request">Soumettre ma demande</span> →</button>
+        <small data-fr="Pré-lancement : demande préliminaire, sans engagement." data-en="Pre-launch: preliminary inquiry, no obligation.">Pré-lancement : demande préliminaire, sans engagement.</small>
+        <a class="wa btn line" id="wa" href="#" style="border-color:#102B46;color:#102B46">WhatsApp</a>
+        <span class="ok" id="ok" role="status" data-fr="Aperçu : formulaire valide. L'envoi sera actif une fois le site en ligne." data-en="Preview: form is valid. Sending goes live once the site is published.">Aperçu : formulaire valide. L'envoi sera actif une fois le site en ligne.</span>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <a class="brand" href="#top" aria-label="Senegal Corporate Supply"><svg viewBox="0 0 100 110" aria-hidden="true"><use href="#cubeW"/></svg><span class="wm"><b>SENEGAL</b><span>CORPORATE SUPPLY</span></span></a>
+        <p style="margin-top:14px" data-fr="Expertise internationale. Engagement local." data-en="International expertise. Local commitment.">Expertise internationale. Engagement local.</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>contact@senegalcorporatesupply.com</p>
+        <p>Dakar, Sénégal</p>
+      </div>
+      <div>
+        <h3 data-fr="Statut" data-en="Status">Statut</h3>
+        <p data-fr="Société en cours de constitution. Les demandes reçues avant le démarrage commercial (2027) sont des demandes préliminaires." data-en="Company in formation. Requests received before commercial launch (2027) are preliminary inquiries.">Société en cours de constitution. Les demandes reçues avant le démarrage commercial (2027) sont des demandes préliminaires.</p>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© 2026 Senegal Corporate Supply · <span data-fr="Les illustrations sont indicatives. Les descriptions d'expérience professionnelle n'impliquent aucune affiliation ni approbation d'un employeur." data-en="Illustrations are indicative. Descriptions of professional experience do not imply any employer affiliation or endorsement.">Les illustrations sont indicatives. Les descriptions d'expérience professionnelle n'impliquent aucune affiliation ni approbation d'un employeur.</span></span>
+      <span class="dalal"><span data-fr="Site conçu par" data-en="Website by">Site conçu par</span> <a href="https://dalaltechnologies.com/" target="_blank" rel="noopener">Dalal Technologies</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+{
+  // Set the official WhatsApp Business number here (digits only, e.g. "2217XXXXXXXX") once it exists.
+  const WHATSAPP = '';
+
+  const T = {
+    fr: { none: 'Aucun fichier sélectionné', co: 'Indiquez le nom de votre entreprise.', name: 'Indiquez le nom du contact.', cat: 'Choisissez un type de demande.',
+          contact: 'Indiquez au moins un e-mail ou un numéro de téléphone.', mail: "L'adresse e-mail semble incorrecte.", need: 'Décrivez votre besoin ou joignez un fichier.',
+          ok: 'Merci de cocher la case de consentement.', size: 'Les pièces jointes dépassent 8 Mo au total.', type: 'Type de fichier non accepté (PDF, image ou Excel).',
+          model: { 'auto-flottes': 'Véhicule (marque, modèle, année)', 'industriel': 'Équipement (marque, modèle)', 'multiple': 'Véhicules ou équipements concernés' } },
+    en: { none: 'No file selected', co: 'Please enter your company name.', name: 'Please enter a contact name.', cat: 'Please choose a request type.',
+          contact: 'Please provide at least an email or a phone number.', mail: 'The email address looks incorrect.', need: 'Describe your need or attach a file.',
+          ok: 'Please tick the consent box.', size: 'Attachments exceed 8 MB in total.', type: 'File type not accepted (PDF, image or Excel).',
+          model: { 'auto-flottes': 'Vehicle (make, model, year)', 'industriel': 'Equipment (make, model)', 'multiple': 'Vehicles or equipment concerned' } }
+  };
+  let lang = 'fr';
+  const $ = (id) => document.getElementById(id);
+  const els = document.querySelectorAll('[data-fr]');
+  const phs = document.querySelectorAll('[data-fr-ph]');
+
+  const fileName = (i) => { const inp = $('f-file' + i), out = $('fn' + i); if (inp.files.length) { out.textContent = inp.files[0].name; out.dataset.empty = ''; } else { out.textContent = T[lang].none; out.dataset.empty = '1'; } };
+  const catLabel = () => { const c = document.querySelector('input[name=categorie]:checked'); if (c) $('l-model').textContent = T[lang].model[c.value]; };
+
+  const setLang = (l) => {
+    lang = l;
+    els.forEach(e => { e.textContent = e.dataset[l]; });
+    phs.forEach(e => { e.placeholder = e.dataset[l + 'Ph']; });
+    document.documentElement.lang = l;
+    $('b-fr').setAttribute('aria-pressed', l === 'fr');
+    $('b-en').setAttribute('aria-pressed', l === 'en');
+    $('f-lang').value = l;
+    fileName(1); fileName(2); catLabel();
+    if ($('err').textContent) validate();
+    try { localStorage.setItem('scs-lang', l); } catch (e) {}
+  };
+  $('b-fr').addEventListener('click', () => setLang('fr'));
+  $('b-en').addEventListener('click', () => setLang('en'));
+
+  const nav = $('nav'), menu = $('menu');
+  menu.addEventListener('click', () => { const o = nav.classList.toggle('open'); menu.setAttribute('aria-expanded', o); });
+  nav.addEventListener('click', (e) => { if (e.target.tagName === 'A') { nav.classList.remove('open'); menu.setAttribute('aria-expanded', 'false'); } });
+
+  if (WHATSAPP) { const wa = $('wa'); wa.href = 'https://wa.me/' + WHATSAPP; wa.style.display = 'inline-flex'; }
+
+  $('f-file1').addEventListener('change', () => fileName(1));
+  $('f-file2').addEventListener('change', () => fileName(2));
+  document.querySelectorAll('input[name=categorie]').forEach(r => r.addEventListener('change', catLabel));
+
+  const form = $('rfq');
+  const okTypes = /\.(pdf|jpe?g|png|webp|heic|xlsx?|csv)$/i;
+  function validate() {
+    const t = T[lang];
+    const files = [$('f-file1'), $('f-file2')].flatMap(i => [...i.files]);
+    const total = files.reduce((s, f) => s + f.size, 0);
+    const mail = $('f-mail').value.trim(), tel = $('f-tel').value.trim();
+    let m = '', focus = null;
+    if (!document.querySelector('input[name=categorie]:checked')) { m = t.cat; focus = document.querySelector('input[name=categorie]'); }
+    else if (!$('f-co').value.trim()) { m = t.co; focus = $('f-co'); }
+    else if (!$('f-name').value.trim()) { m = t.name; focus = $('f-name'); }
+    else if (!mail && !tel) { m = t.contact; focus = $('f-mail'); }
+    else if (mail && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail)) { m = t.mail; focus = $('f-mail'); }
+    else if (!$('f-msg').value.trim() && !files.length) { m = t.need; focus = $('f-msg'); }
+    else if (files.some(f => !okTypes.test(f.name))) { m = t.type; focus = $('f-file1'); }
+    else if (total > 8 * 1024 * 1024) { m = t.size; focus = $('f-file1'); }
+    else if (!$('f-ok').checked) { m = t.ok; focus = $('f-ok'); }
+    $('err').textContent = m;
+    return { valid: !m, focus };
+  }
+
+  const onLive = /netlify\.app$|senegalcorporatesupply\.com$/.test(location.hostname);
+  form.addEventListener('submit', (ev) => {
+    const r = validate();
+    if (!r.valid) { ev.preventDefault(); r.focus && r.focus.focus(); return; }
+    const d = new Date(), pad = (n) => String(n).padStart(2, '0');
+    const ref = 'SCS-' + String(d.getFullYear()).slice(2) + pad(d.getMonth() + 1) + pad(d.getDate()) + '-' + Math.random().toString(36).slice(2, 6).toUpperCase();
+    $('f-ref').value = ref;
+    try { sessionStorage.setItem('scs-ref', ref); sessionStorage.setItem('scs-lang', lang); } catch (e) {}
+    if (!onLive) { ev.preventDefault(); $('ok').style.display = 'inline'; }
+  });
+
+  let saved = 'fr';
+  try { saved = localStorage.getItem('scs-lang') || 'fr'; } catch (e) {}
+  setLang(saved === 'en' ? 'en' : 'fr');
+}
+</script>
+</body>
+</html>

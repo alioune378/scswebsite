@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Merci — Senegal Corporate Supply</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#fff;color:#18232f;font:17px/1.6 "Archivo",system-ui,sans-serif;padding:24px;text-align:center}
+h1{font-stretch:112%;font-size:clamp(28px,4vw,40px);margin:18px 0 10px;color:#102B46;line-height:1.1}
+p{color:#4f5d6c;max-width:52ch;margin:0 auto 8px}
+.ref{display:inline-block;margin:10px 0 6px;padding:8px 16px;border:2px solid #BC944D;border-radius:8px;font-weight:800;color:#102B46;letter-spacing:.04em}
+a{display:inline-block;margin-top:22px;background:#BC944D;color:#0d2136;font-weight:700;text-decoration:none;padding:13px 22px;border-radius:6px}
+svg{width:56px;height:62px}
+</style>
+</head>
+<body>
+<main>
+  <svg viewBox="0 0 100 110" aria-hidden="true"><polygon points="50,6 92,30 50,54 8,30" fill="#102B46"/><polygon points="50,20 68,30 50,40 32,30" fill="#fff"/><polygon points="6,36 47,59 47,104 6,81" fill="#102B46"/><polygon points="53,59 94,36 94,81 53,104" fill="#BC944D"/></svg>
+  <h1 id="t">Votre demande a bien été reçue.</h1>
+  <p id="r" hidden><span id="rl">Référence de votre demande :</span><br><span class="ref" id="ref"></span></p>
+  <p id="m">Merci. Un interlocuteur SCS revient vers vous ; l'accusé de réception est visé sous 4 heures ouvrées. Pendant le pré-lancement, il s'agit d'une demande préliminaire, sans engagement.</p>
+  <a id="b" href="/">Retour à l'accueil</a>
+</main>
+<script>
+{
+  let ref = '', lang = 'fr';
+  try { ref = sessionStorage.getItem('scs-ref') || ''; lang = sessionStorage.getItem('scs-lang') || 'fr'; sessionStorage.removeItem('scs-ref'); } catch (e) {}
+  if (lang === 'en') {
+    document.documentElement.lang = 'en';
+    document.getElementById('t').textContent = 'Your request has been received.';
+    document.getElementById('rl').textContent = 'Your request reference:';
+    document.getElementById('m').textContent = 'Thank you. An SCS contact will get back to you; acknowledgment is targeted within 4 business hours. During pre-launch, this is a preliminary inquiry with no obligation.';
+    document.getElementById('b').textContent = 'Back to home';
+  }
+  if (ref) { document.getElementById('ref').textContent = ref; document.getElementById('r').hidden = false; }
+}
+</script>
+</body>
+</html>
