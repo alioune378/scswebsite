@@ -126,6 +126,10 @@ nav a:hover{color:var(--head)}
 .ledger .tot{border-bottom:0;border-top:2px solid var(--head);font-weight:800;color:var(--head)}
 .ledger p{font-size:13.5px;color:var(--mute);margin-top:10px}
 
+.terms{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.terms li{border-left:3px solid var(--gold);padding:2px 0 2px 14px}
+.terms b{display:block;color:var(--head);font-size:15px}
+.terms span{display:block;color:var(--mute);font-size:14px;line-height:1.45;margin-top:3px}
 /* method */
 .steps{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;counter-reset:s}
 .steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
@@ -204,7 +208,7 @@ footer p+p{margin-top:8px}
 .legal{border-top:1px solid #20384f;margin-top:30px;padding-top:18px;display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between;font-size:13.5px}
 .dalal a{color:#e8d3a8;font-weight:700;text-decoration:none}.dalal a:hover{text-decoration:underline}
 
-@media(max-width:1020px){.team{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.four,.sectors{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:1020px){.terms{grid-template-columns:repeat(2,minmax(0,1fr))}.team{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.four,.sectors{grid-template-columns:repeat(2,minmax(0,1fr))}
   .menu,.hq{display:inline-flex;align-items:center;justify-content:center}.lang{margin-left:auto}
   nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:6px max(5vw,18px) 12px}
   nav.open{display:flex}nav a{padding:12px 0;border-bottom:1px solid var(--line);font-size:16px}}
@@ -212,7 +216,7 @@ footer p+p{margin-top:8px}
   .sheet{justify-self:center;max-width:380px}.sheet::before{inset:10px -8px -8px 10px}.slip{left:8px;bottom:8px}
   form,.tgrid,.cats{grid-template-columns:minmax(0,1fr)}.founder{grid-template-columns:110px minmax(0,1fr)}.portrait{width:110px}.portrait span{font-size:28px}
   .harbor::before{background:rgba(10,25,47,.8)}}
-@media(max-width:560px){.team{grid-template-columns:minmax(0,1fr)}}@media(max-width:600px){.hero h1{font-size:34px}.hero .lead{font-size:16.5px}.lead{font-size:16px}
+@media(max-width:560px){.team,.terms{grid-template-columns:minmax(0,1fr)}}@media(max-width:600px){.hero h1{font-size:34px}.hero .lead{font-size:16.5px}.lead{font-size:16px}
   .steps{grid-template-columns:minmax(0,1fr)}.steps li{display:grid;grid-template-columns:30px minmax(0,1fr);column-gap:12px;padding:14px}.steps li::before{grid-row:span 3;margin:0}
   .grid4 div{padding:13px}.grid4 span{font-size:13.5px}.spec .body{padding:12px 14px 14px}.spec p{font-size:13.5px}
   .wm span{font-size:10px}.brand svg{width:30px;height:34px}.wm b{font-size:14px}}
@@ -455,6 +459,12 @@ footer p+p{margin-top:8px}
         <p data-fr="Chaque devis indique sa durée de validité et le délai annoncé." data-en="Each quote states its validity period and lead time.">Chaque devis indique sa durée de validité et le délai annoncé.</p>
       </div>
     </div>
+    <ul class="terms">
+      <li><b data-fr="Délai de devis" data-en="Quote turnaround">Délai de devis</b><span data-fr="Visé sous 24 à 72 h ouvrées selon la complexité et la réponse des fournisseurs." data-en="Targeted within 24–72 business hours, depending on complexity and supplier response.">Visé sous 24 à 72 h ouvrées selon la complexité et la réponse des fournisseurs.</span></li>
+      <li><b data-fr="Paiement" data-en="Payment">Paiement</b><span data-fr="Conditions précisées dans chaque offre ; acompte demandé sur les commandes spéciales ou importées." data-en="Terms set out in each offer; a deposit is required on special or imported orders.">Conditions précisées dans chaque offre ; acompte demandé sur les commandes spéciales ou importées.</span></li>
+      <li><b data-fr="Garantie et retours" data-en="Warranty & returns">Garantie et retours</b><span data-fr="Garantie du fabricant ou du fournisseur transmise lorsqu'elle existe ; conditions de retour précisées au devis." data-en="Manufacturer or supplier warranty passed on where it exists; return terms set out in the quote.">Garantie du fabricant ou du fournisseur transmise lorsqu'elle existe ; conditions de retour précisées au devis.</span></li>
+      <li><b data-fr="Taille de commande" data-en="Order size">Taille de commande</b><span data-fr="Une pièce urgente ou une liste complète : les deux sont traitées." data-en="A single urgent part or a full list: we handle both.">Une pièce urgente ou une liste complète : les deux sont traitées.</span></li>
+    </ul>
   </div>
 </section>
 
