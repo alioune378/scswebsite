@@ -66,7 +66,7 @@ nav a:hover{color:var(--head)}
 .hero{padding-top:clamp(24px,4vw,60px)}
 .hgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);align-items:center}
 .tag{font-size:13.5px;font-weight:700;color:var(--goldt)}
-.hero h1{font-size:clamp(34px,5vw,58px);font-weight:800;margin-top:10px}
+.hero h1{font-size:clamp(32px,4.2vw,50px);font-weight:800;margin-top:10px}
 .hero .lead{font-size:18px;margin-top:14px}
 .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px;align-items:center}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:6px;font:700 16px "Archivo",sans-serif;text-decoration:none;cursor:pointer;border:2px solid transparent}
@@ -196,7 +196,7 @@ details.tech summary{cursor:pointer;font-weight:600;font-size:14.5px;min-height:
 .send .btn{border:0}
 .send small{color:#5a6877;font-size:13.5px}
 .ok{display:none;color:#1f6b3a;font-weight:600}
-.hp{position:absolute;left:-9999px}
+.hp{display:none!important}
 .wa{display:none}
 
 /* footer */
@@ -221,6 +221,24 @@ footer p+p{margin-top:8px}
   .grid4 div{padding:13px}.grid4 span{font-size:13.5px}.spec .body{padding:12px 14px 14px}.spec p{font-size:13.5px}
   .wm span{font-size:10px}.brand svg{width:30px;height:34px}.wm b{font-size:14px}}
 @media(max-width:340px){.four,.sectors{grid-template-columns:minmax(0,1fr)}}@media(max-width:400px){.bar{gap:8px}}
+
+/* final refinements */
+.keep{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2)}
+.kgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(20px,4vw,56px);align-items:center}
+.keep h2{font-size:clamp(24px,2.9vw,34px);border-left:4px solid var(--gold);padding-left:18px}
+.keep ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.keep li b{color:var(--head);display:block}
+.keep li span{color:var(--mute);font-size:15px}
+.yn{display:flex;gap:10px;margin-top:8px}
+.yn label{display:flex;gap:8px;align-items:center;border:1px solid #c7d0da;border-radius:8px;padding:0 16px;min-height:48px;cursor:pointer;font-weight:600}
+.yn input{width:20px;height:20px;min-height:0;accent-color:#102B46}
+.yn label:has(input:checked){border-color:#102B46;background:#f1f4f8}
+.regi{margin-top:18px;font-size:14px;color:var(--mute);max-width:90ch;padding:14px 16px;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+.ph{width:52px;height:52px;border-radius:50%;background:var(--bg2);border:1px solid var(--line);display:grid;place-items:center;margin-bottom:12px;overflow:hidden}
+.ph svg{width:26px;height:26px;margin:0}.ph img{width:100%;height:100%;object-fit:cover}
+.disc b{color:var(--head)}
+.steps p{font-size:14.5px}
+@media(max-width:780px){.kgrid{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -286,11 +304,12 @@ footer p+p{margin-top:8px}
       <span class="wm"><b>SENEGAL</b><span>CORPORATE SUPPLY</span></span>
     </a>
     <nav id="nav" aria-label="Navigation">
-      <a href="#expertises" data-fr="Expertises" data-en="Expertise">Expertises</a>
+      <a href="#solutions" data-fr="Solutions" data-en="Solutions">Solutions</a>
       <a href="#pieces" data-fr="Pièces" data-en="Parts">Pièces</a>
       <a href="#methode" data-fr="Méthode" data-en="Approach">Méthode</a>
-      <a href="#equipe" data-fr="Qui sommes-nous" data-en="About">Qui sommes-nous</a>
-      <a href="#devis" data-fr="Demande de devis" data-en="Request a quote">Demande de devis</a>
+      <a href="#equipe" data-fr="Équipe" data-en="Team">Équipe</a>
+      <a href="#conditions" data-fr="Conditions" data-en="Terms">Conditions</a>
+      <a href="#devis" data-fr="Demande de prix" data-en="Request a quote">Demande de prix</a>
     </nav>
     <div class="lang" role="group" aria-label="Langue / Language">
       <button type="button" id="b-fr" aria-pressed="true">FR</button>
@@ -305,19 +324,18 @@ footer p+p{margin-top:8px}
 <section class="band hero">
   <div class="wrap hgrid">
     <div>
-      <p class="tag" data-fr="Expertise internationale. Engagement local." data-en="International expertise. Local commitment.">Expertise internationale. Engagement local.</p>
-      <h1 data-fr="Vos opérations ne peuvent pas attendre." data-en="Your operations can't wait.">Vos opérations ne peuvent pas attendre.</h1>
-      <p class="lead" data-fr="Lorsque vos fournisseurs habituels n'ont pas la bonne référence, SCS recherche la solution adaptée à vos exigences techniques, budgétaires et opérationnelles." data-en="When your usual suppliers don't have the right part, SCS sources a solution that fits your technical, budget and operational requirements.">Lorsque vos fournisseurs habituels n'ont pas la bonne référence, SCS recherche la solution adaptée à vos exigences techniques, budgétaires et opérationnelles.</p>
+      <p class="tag" data-fr="Approvisionnement professionnel B2B" data-en="B2B professional procurement">Approvisionnement professionnel B2B</p>
+      <h1 data-fr="La bonne pièce. Même lorsque vos fournisseurs habituels ne l'ont pas." data-en="The right part. Even when your usual suppliers don't have it.">La bonne pièce. Même lorsque vos fournisseurs habituels ne l'ont pas.</h1>
+      <p class="lead" data-fr="SCS recherche et fournit sur commande les pièces automobiles, composants industriels et références difficiles à trouver, pour les entreprises au Sénégal." data-en="SCS sources and supplies, to order, vehicle parts, industrial components and hard-to-find references for businesses in Senegal.">SCS recherche et fournit sur commande les pièces automobiles, composants industriels et références difficiles à trouver, pour les entreprises au Sénégal.</p>
       <div class="cta">
-        <a class="btn gold" href="#devis"><span data-fr="Soumettre ma demande" data-en="Submit my request">Soumettre ma demande</span> →</a>
-        <a class="btn line" href="#methode" data-fr="Notre méthode" data-en="Our approach">Notre méthode</a>
+        <a class="btn gold" href="#devis"><span data-fr="Soumettre une demande de prix" data-en="Submit a quote request">Soumettre une demande de prix</span> →</a>
       </div>
-      <p class="micro" data-fr="Dakar, Sénégal · Pré-lancement 2027 — accusé de réception visé sous 4 h ouvrées." data-en="Dakar, Senegal · Pre-launch 2027 — acknowledgment targeted within 4 business hours.">Dakar, Sénégal · Pré-lancement 2027 — accusé de réception visé sous 4 h ouvrées.</p>
       <ul class="trust">
-        <li class="ck" data-fr="Référence technique vérifiée" data-en="Technical reference verified">Référence technique vérifiée</li>
-        <li class="ck" data-fr="Source documentée" data-en="Documented source">Source documentée</li>
-        <li class="ck" data-fr="Coût rendu Dakar" data-en="Landed cost in Dakar">Coût rendu Dakar</li>
+        <li class="ck" data-fr="Compatibilité vérifiée" data-en="Compatibility verified">Compatibilité vérifiée</li>
+        <li class="ck" data-fr="Fournisseur identifié" data-en="Supplier identified">Fournisseur identifié</li>
+        <li class="ck" data-fr="Prix total rendu Dakar" data-en="Total landed price, Dakar">Prix total rendu Dakar</li>
       </ul>
+      <p class="micro" data-fr="Pré-lancement commercial 2027 · Dakar, Sénégal" data-en="Commercial pre-launch 2027 · Dakar, Senegal">Pré-lancement commercial 2027 · Dakar, Sénégal</p>
     </div>
     <figure class="sheet" aria-hidden="true">
       <div class="paper">
@@ -330,83 +348,78 @@ footer p+p{margin-top:8px}
           <text x="40" y="58" data-fr="Turbocompresseur" data-en="Turbocharger">Turbocompresseur</text>
           <text x="262" y="142" data-fr="Calculateur moteur (ECU)" data-en="Engine control unit (ECU)">Calculateur moteur (ECU)</text>
           <text x="282" y="336" data-fr="Pompe haute pression" data-en="High-pressure pump">Pompe haute pression</text>
-          <text x="420" y="390" text-anchor="end">SCS · REF —</text>
         </svg>
       </div>
       <div class="slip">
         <b>APPROVISIONNEMENT · SCS</b>
         <span class="ck" data-fr="Référence technique identifiée" data-en="Technical reference identified">Référence technique identifiée</span>
-        <span class="ck" data-fr="Sources qualifiées comparées*" data-en="Qualified sources compared*">Sources qualifiées comparées*</span>
+        <span class="ck" data-fr="Sources comparées lorsque possible" data-en="Sources compared where possible">Sources comparées lorsque possible</span>
         <span class="ck" data-fr="Devis détaillé rendu Dakar" data-en="Detailed landed quote, Dakar">Devis détaillé rendu Dakar</span>
       </div>
     </figure>
   </div>
 </section>
 
-<section class="band alt">
-  <div class="wrap">
-    <h2 data-fr="Une pièce manquante ne devrait jamais ralentir toute votre entreprise." data-en="A missing part should never slow down your whole business.">Une pièce manquante ne devrait jamais ralentir toute votre entreprise.</h2>
-    <div class="three">
-      <div class="prob"><h3 data-fr="Un équipement immobilisé" data-en="Equipment off the road">Un équipement immobilisé</h3><p data-fr="Chaque journée d'arrêt pèse sur votre productivité, vos livraisons et vos revenus." data-en="Every day of downtime weighs on your productivity, deliveries and revenue.">Chaque journée d'arrêt pèse sur votre productivité, vos livraisons et vos revenus.</p></div>
-      <div class="prob"><h3 data-fr="Une référence incorrecte" data-en="The wrong part number">Une référence incorrecte</h3><p data-fr="Une erreur de commande, c'est un fret payé deux fois et des semaines perdues." data-en="An ordering error means freight paid twice and weeks lost.">Une erreur de commande, c'est un fret payé deux fois et des semaines perdues.</p></div>
-      <div class="prob"><h3 data-fr="Des coûts imprévus" data-en="Unexpected costs">Des coûts imprévus</h3><p data-fr="Transport, droits et frais ajoutés en cours de route font dérailler votre budget." data-en="Freight, duties and fees added along the way derail your budget.">Transport, droits et frais ajoutés en cours de route font dérailler votre budget.</p></div>
-    </div>
-    <p class="close" data-fr="SCS ne vous demande pas de changer de fournisseurs : nous intervenons en complément, là où la bonne référence manque." data-en="SCS doesn't ask you to replace your suppliers: we step in alongside them, where the right part is missing.">SCS ne vous demande pas de changer de fournisseurs : nous intervenons en complément, là où la bonne référence manque.</p>
+<section class="band keep">
+  <div class="wrap kgrid">
+    <h2 data-fr="Conservez vos fournisseurs habituels. Faites appel à SCS lorsque vos approvisionnements deviennent complexes." data-en="Keep your usual suppliers. Call on SCS when sourcing gets complicated.">Conservez vos fournisseurs habituels. Faites appel à SCS lorsque vos approvisionnements deviennent complexes.</h2>
+    <ul>
+      <li><b data-fr="Un équipement immobilisé" data-en="Equipment off the road">Un équipement immobilisé</b><span data-fr="chaque jour d'arrêt coûte plus cher que la pièce." data-en="every day of downtime costs more than the part.">chaque jour d'arrêt coûte plus cher que la pièce.</span></li>
+      <li><b data-fr="Une référence introuvable" data-en="A part nobody stocks">Une référence introuvable</b><span data-fr="vos fournisseurs n'ont pas la pièce, ou pas dans le délai." data-en="your suppliers don't have it, or not in time.">vos fournisseurs n'ont pas la pièce, ou pas dans le délai.</span></li>
+      <li><b data-fr="Des coûts imprévus" data-en="Unexpected costs">Des coûts imprévus</b><span data-fr="fret, droits et frais ajoutés en cours de route." data-en="freight, duties and fees added along the way.">fret, droits et frais ajoutés en cours de route.</span></li>
+    </ul>
   </div>
 </section>
 
-<section class="band" id="expertises">
+<section class="band" id="solutions">
   <div class="wrap">
-    <h2 data-fr="Deux expertises, un seul interlocuteur" data-en="Two specialties, one point of contact">Deux expertises, un seul interlocuteur</h2>
+    <h2 data-fr="Nos solutions" data-en="Our solutions">Nos solutions</h2>
     <div class="two">
       <article class="sol">
         <div class="art" aria-hidden="true">
-          <svg class="draw" viewBox="0 0 460 170">
-            <rect width="460" height="170" fill="url(#gr)"/>
-            <path class="s f" d="M24 120 V96 h60 l22 -26 h58 l18 26 h70 v24z"/>
-            <path class="s" d="M112 76 h48 l12 20 h-60z"/>
-            <circle class="s f" cx="70" cy="122" r="16"/><circle class="g" cx="70" cy="122" r="5"/>
-            <circle class="s f" cx="210" cy="122" r="16"/><circle class="g" cx="210" cy="122" r="5"/>
-            <path class="s f" d="M268 122 V52 h96 v70z"/>
-            <path class="s f" d="M364 122 V74 h36 l26 24 v24z"/>
-            <path class="s" d="M372 82 h26 l16 16 h-42z"/>
-            <circle class="s f" cx="300" cy="124" r="15"/><circle class="g" cx="300" cy="124" r="5"/>
-            <circle class="s f" cx="400" cy="124" r="15"/><circle class="g" cx="400" cy="124" r="5"/>
-            <path class="d" d="M10 142 H450"/>
+          <svg class="draw" viewBox="0 0 460 150">
+            <rect width="460" height="150" fill="url(#gr)"/>
+            <path class="s f" d="M24 110 V86 h60 l22 -26 h58 l18 26 h70 v24z"/>
+            <path class="s" d="M112 66 h48 l12 20 h-60z"/>
+            <circle class="s f" cx="70" cy="112" r="16"/><circle class="g" cx="70" cy="112" r="5"/>
+            <circle class="s f" cx="210" cy="112" r="16"/><circle class="g" cx="210" cy="112" r="5"/>
+            <path class="s f" d="M268 112 V42 h96 v70z"/>
+            <path class="s f" d="M364 112 V64 h36 l26 24 v24z"/>
+            <path class="s" d="M372 72 h26 l16 16 h-42z"/>
+            <circle class="s f" cx="300" cy="114" r="15"/><circle class="g" cx="300" cy="114" r="5"/>
+            <circle class="s f" cx="400" cy="114" r="15"/><circle class="g" cx="400" cy="114" r="5"/>
           </svg>
         </div>
         <div class="body">
-          <h3 data-fr="Pièces & maintenance de flottes" data-en="Fleet parts & maintenance">Pièces & maintenance de flottes</h3>
+          <h3 data-fr="Approvisionnement en pièces pour flottes" data-en="Parts supply for fleets">Approvisionnement en pièces pour flottes</h3>
           <p data-fr="Pick-up et 4×4, utilitaires, poids lourds et engins — des pièces d'entretien aux composants techniques, sur commande confirmée." data-en="Pick-ups and 4×4s, vans, heavy trucks and equipment — from service parts to technical components, against confirmed orders.">Pick-up et 4×4, utilitaires, poids lourds et engins — des pièces d'entretien aux composants techniques, sur commande confirmée.</p>
           <ul>
-            <li class="ck" data-fr="Identification par VIN, référence ou photo avant toute commande" data-en="Identification by VIN, part number or photo before any order">Identification par VIN, référence ou photo avant toute commande</li>
-            <li class="ck" data-fr="Pièces d'origine sur demande ; alternatives qualifiées seulement avec votre accord écrit" data-en="OEM parts on request; qualified alternatives only with your written approval">Pièces d'origine sur demande ; alternatives qualifiées seulement avec votre accord écrit</li>
-            <li class="ck" data-fr="Traitement prioritaire des véhicules immobilisés" data-en="Priority handling for vehicles off the road">Traitement prioritaire des véhicules immobilisés</li>
+            <li class="ck" data-fr="Identification par VIN, référence ou simple photo" data-en="Identification by VIN, part number or just a photo">Identification par VIN, référence ou simple photo</li>
+            <li class="ck" data-fr="Pièce d'origine ou équivalent qualifié, selon votre choix écrit" data-en="OEM or qualified equivalent, as you choose in writing">Pièce d'origine ou équivalent qualifié, selon votre choix écrit</li>
           </ul>
         </div>
       </article>
       <article class="sol">
         <div class="art" aria-hidden="true">
-          <svg class="draw" viewBox="0 0 460 170">
-            <rect width="460" height="170" fill="url(#gr)"/>
-            <path class="g" d="M70 54 Q200 0 330 92" stroke-dasharray="5 6"/>
-            <path class="g" d="M90 128 Q210 150 330 100" stroke-dasharray="5 6"/>
-            <path class="g" d="M250 40 Q300 50 330 92" stroke-dasharray="5 6"/>
-            <circle class="s f" cx="70" cy="54" r="9"/><circle class="s f" cx="90" cy="128" r="9"/><circle class="s f" cx="250" cy="40" r="9"/>
-            <text x="58" y="34" data-fr="Amérique du Nord" data-en="North America">Amérique du Nord</text>
-            <text x="230" y="22" data-fr="Europe" data-en="Europe">Europe</text>
-            <text x="74" y="156" data-fr="Marché local" data-en="Local market">Marché local</text>
-            <g transform="translate(316,62)"><path class="gf" d="M18 0 a18 18 0 0 1 18 18 c0 14 -18 34 -18 34 s-18 -20 -18 -34 a18 18 0 0 1 18 -18z"/><circle cx="18" cy="18" r="6" fill="#fff"/></g>
-            <text x="360" y="88" style="font-weight:800;fill:var(--draw)">Dakar</text>
+          <svg class="draw" viewBox="0 0 460 150">
+            <rect width="460" height="150" fill="url(#gr)"/>
+            <path class="g" d="M70 50 Q200 0 330 82" stroke-dasharray="5 6"/>
+            <path class="g" d="M90 118 Q210 140 330 90" stroke-dasharray="5 6"/>
+            <path class="g" d="M250 36 Q300 46 330 82" stroke-dasharray="5 6"/>
+            <circle class="s f" cx="70" cy="50" r="9"/><circle class="s f" cx="90" cy="118" r="9"/><circle class="s f" cx="250" cy="36" r="9"/>
+            <text x="58" y="30" data-fr="Amérique du Nord" data-en="North America">Amérique du Nord</text>
+            <text x="230" y="18" data-fr="Europe" data-en="Europe">Europe</text>
+            <text x="108" y="140" data-fr="Marché local" data-en="Local market">Marché local</text>
+            <g transform="translate(316,52)"><path class="gf" d="M18 0 a18 18 0 0 1 18 18 c0 14 -18 34 -18 34 s-18 -20 -18 -34 a18 18 0 0 1 18 -18z"/><circle cx="18" cy="18" r="6" fill="#fff"/></g>
+            <text x="360" y="78" style="font-weight:800;fill:var(--draw)">Dakar</text>
           </svg>
         </div>
         <div class="body">
-          <h3 data-fr="Sourcing international" data-en="International sourcing">Sourcing international</h3>
-          <p data-fr="Références difficiles et composants introuvables localement, recherchés auprès de fournisseurs qualifiés." data-en="Hard-to-find references and components not available locally, sourced from qualified suppliers.">Références difficiles et composants introuvables localement, recherchés auprès de fournisseurs qualifiés.</p>
+          <h3 data-fr="Sourcing international spécialisé" data-en="Specialist international sourcing">Sourcing international spécialisé</h3>
+          <p data-fr="Composants industriels et références introuvables localement, recherchés auprès de fournisseurs vérifiés." data-en="Industrial components and references not available locally, sourced from verified suppliers.">Composants industriels et références introuvables localement, recherchés auprès de fournisseurs vérifiés.</p>
           <ul>
             <li class="ck" data-fr="Marchés local, européen et nord-américain comparés lorsque possible" data-en="Local, European and North American markets compared where possible">Marchés local, européen et nord-américain comparés lorsque possible</li>
-            <li class="ck" data-fr="Fournisseurs vérifiés : statut légal, garantie, conditions écrites" data-en="Verified suppliers: legal status, warranty, written terms">Fournisseurs vérifiés : statut légal, garantie, conditions écrites</li>
-            <li class="ck" data-fr="Suivi jusqu'à la livraison signée à Dakar" data-en="Tracked through to signed delivery in Dakar">Suivi jusqu'à la livraison signée à Dakar</li>
+            <li class="ck" data-fr="Le VIN et les spécifications de votre marché priment sur le prix" data-en="Your VIN and market specifications come before price">Le VIN et les spécifications de votre marché priment sur le prix</li>
           </ul>
         </div>
       </article>
@@ -416,132 +429,95 @@ footer p+p{margin-top:8px}
 
 <section class="band alt" id="pieces">
   <div class="wrap">
-    <h2 data-fr="Des pièces courantes aux références les plus complexes" data-en="From routine parts to the most complex references">Des pièces courantes aux références les plus complexes</h2>
-    <p class="lead" data-fr="Nous recherchons les composants nécessaires à la maintenance et à la continuité opérationnelle de vos véhicules et équipements, selon vos spécifications techniques." data-en="We source the components needed to maintain your vehicles and equipment and keep them running, to your technical specifications.">Nous recherchons les composants nécessaires à la maintenance et à la continuité opérationnelle de vos véhicules et équipements, selon vos spécifications techniques.</p>
+    <h2 data-fr="Pièces techniques et références difficiles à trouver" data-en="Technical parts and hard-to-find references">Pièces techniques et références difficiles à trouver</h2>
     <div class="four">
-      <article class="spec"><div class="art" aria-hidden="true"><svg class="draw" viewBox="0 0 170 120"><rect width="170" height="120" fill="url(#gr)"/><g transform="translate(18,6) scale(.7)"><use href="#pump"/></g></svg></div><div class="body"><h3 data-fr="Injection & motorisation" data-en="Injection & engine">Injection & motorisation</h3><p data-fr="Pompes haute pression, injecteurs, turbocompresseurs." data-en="High-pressure pumps, injectors, turbochargers.">Pompes haute pression, injecteurs, turbocompresseurs.</p></div></article>
-      <article class="spec"><div class="art" aria-hidden="true"><svg class="draw" viewBox="0 0 170 120"><rect width="170" height="120" fill="url(#gr)"/><g transform="translate(14,14)"><use href="#ecu"/></g></svg></div><div class="body"><h3 data-fr="Électronique & calculateurs" data-en="Electronics & control units">Électronique & calculateurs</h3><p data-fr="Calculateurs moteur, capteurs, faisceaux et modules électroniques." data-en="Engine control units, sensors, harnesses and electronic modules.">Calculateurs moteur, capteurs, faisceaux et modules électroniques.</p></div></article>
-      <article class="spec"><div class="art" aria-hidden="true"><svg class="draw" viewBox="0 0 170 120"><rect width="170" height="120" fill="url(#gr)"/><g transform="translate(10,8)"><use href="#gears"/></g></svg></div><div class="body"><h3 data-fr="Transmission & motricité" data-en="Transmission & drivetrain">Transmission & motricité</h3><p data-fr="Composants de transmission, différentiels et éléments spécialisés." data-en="Transmission components, differentials and specialist parts.">Composants de transmission, différentiels et éléments spécialisés.</p></div></article>
-      <article class="spec"><div class="art" aria-hidden="true"><svg class="draw" viewBox="0 0 170 120"><rect width="170" height="120" fill="url(#gr)"/><g transform="translate(10,10)"><use href="#hyd"/></g></svg></div><div class="body"><h3 data-fr="Hydraulique & équipements" data-en="Hydraulics & equipment">Hydraulique & équipements</h3><p data-fr="Pompes hydrauliques, distributeurs et composants pour engins." data-en="Hydraulic pumps, control valves and components for heavy equipment.">Pompes hydrauliques, distributeurs et composants pour engins.</p></div></article>
+      <article class="spec"><div class="art" aria-hidden="true"><svg class="draw" viewBox="0 0 170 110"><rect width="170" height="110" fill="url(#gr)"/><g transform="translate(18,2) scale(.7)"><use href="#pump"/></g></svg></div><div class="body"><h3 data-fr="Injection & motorisation" data-en="Injection & engine">Injection & motorisation</h3><p data-fr="Pompes haute pression, injecteurs, turbocompresseurs." data-en="High-pressure pumps, injectors, turbochargers.">Pompes haute pression, injecteurs, turbocompresseurs.</p></div></article>
+      <article class="spec"><div class="art" aria-hidden="true"><svg class="draw" viewBox="0 0 170 110"><rect width="170" height="110" fill="url(#gr)"/><g transform="translate(14,8)"><use href="#ecu"/></g></svg></div><div class="body"><h3 data-fr="Électronique embarquée" data-en="On-board electronics">Électronique embarquée</h3><p data-fr="Calculateurs, capteurs, faisceaux, modules." data-en="Control units, sensors, harnesses, modules.">Calculateurs, capteurs, faisceaux, modules.</p></div></article>
+      <article class="spec"><div class="art" aria-hidden="true"><svg class="draw" viewBox="0 0 170 110"><rect width="170" height="110" fill="url(#gr)"/><g transform="translate(10,4)"><use href="#gears"/></g></svg></div><div class="body"><h3 data-fr="Transmission spécialisée" data-en="Specialist transmission">Transmission spécialisée</h3><p data-fr="Blocs hydrauliques, différentiels, réducteurs." data-en="Valve bodies, differentials, final drives.">Blocs hydrauliques, différentiels, réducteurs.</p></div></article>
+      <article class="spec"><div class="art" aria-hidden="true"><svg class="draw" viewBox="0 0 170 110"><rect width="170" height="110" fill="url(#gr)"/><g transform="translate(10,4)"><use href="#hyd"/></g></svg></div><div class="body"><h3 data-fr="Hydraulique d'engins" data-en="Equipment hydraulics">Hydraulique d'engins</h3><p data-fr="Pompes, distributeurs, composants mines et BTP." data-en="Pumps, control valves, mining and construction parts.">Pompes, distributeurs, composants mines et BTP.</p></div></article>
     </div>
-    <p class="disc" data-fr="Capacités de recherche sur demande, sous réserve de disponibilité fournisseur et de validation technique — pas de stock permanent. Pièces d'origine ou alternatives qualifiées après validation de vos spécifications." data-en="Sourcing capabilities on request, subject to supplier availability and technical validation — no standing stock. OEM parts or qualified alternatives after your specifications are validated.">Capacités de recherche sur demande, sous réserve de disponibilité fournisseur et de validation technique — pas de stock permanent. Pièces d'origine ou alternatives qualifiées après validation de vos spécifications.</p>
-    <div class="sectors">
-      <div class="sec"><h3 data-fr="Transport & logistique" data-en="Transport & logistics">Transport & logistique</h3><p data-fr="Moins d'immobilisation, pièces urgentes." data-en="Less downtime, urgent parts.">Moins d'immobilisation, pièces urgentes.</p></div>
-      <div class="sec"><h3 data-fr="Mines & BTP" data-en="Mining & construction">Mines & BTP</h3><p data-fr="Références difficiles, délais annoncés." data-en="Hard-to-find parts, stated lead times.">Références difficiles, délais annoncés.</p></div>
-      <div class="sec"><h3 data-fr="Industries & grandes flottes" data-en="Industry & large fleets">Industries & grandes flottes</h3><p data-fr="Réapprovisionnement et conformité." data-en="Replenishment and compliance.">Réapprovisionnement et conformité.</p></div>
-      <div class="sec"><h3 data-fr="Institutions & ONG" data-en="Institutions & NGOs">Institutions & ONG</h3><p data-fr="Traçabilité et pièces justificatives." data-en="Traceability and supporting documents.">Traçabilité et pièces justificatives.</p></div>
-    </div>
+    <p class="disc"><b data-fr="Secteurs :" data-en="Sectors:">Secteurs :</b> <span data-fr="transport et logistique · mines et BTP · industries et grandes flottes · institutions et ONG. Fourniture sur commande, selon disponibilité fournisseur et validation technique." data-en="transport and logistics · mining and construction · industry and large fleets · institutions and NGOs. Supplied to order, subject to supplier availability and technical validation.">transport et logistique · mines et BTP · industries et grandes flottes · institutions et ONG. Fourniture sur commande, selon disponibilité fournisseur et validation technique.</span></p>
   </div>
 </section>
 
-<section class="band">
+<section class="band" id="methode">
+  <div class="wrap">
+    <span class="kick" data-fr="Notre méthode — exemple de mission" data-en="Our approach — sample assignment">Notre méthode — exemple de mission</span>
+    <h2 style="margin-top:6px" data-fr="Un engin immobilisé faute de pompe hydraulique" data-en="A machine stopped for want of a hydraulic pump">Un engin immobilisé faute de pompe hydraulique</h2>
+    <p class="lead" data-fr="Une entreprise de BTP cherche une pompe hydraulique que ses fournisseurs habituels ne proposent pas dans le délai souhaité." data-en="A construction company needs a hydraulic pump its usual suppliers can't provide in time.">Une entreprise de BTP cherche une pompe hydraulique que ses fournisseurs habituels ne proposent pas dans le délai souhaité.</p>
+    <ol class="steps">
+      <li><h3 data-fr="Demande" data-en="Request">Demande</h3><p data-fr="Le responsable maintenance envoie une photo de la pompe et de la plaque constructeur." data-en="The maintenance manager sends a photo of the pump and its nameplate.">Le responsable maintenance envoie une photo de la pompe et de la plaque constructeur.</p></li>
+      <li><h3 data-fr="Identification" data-en="Identification">Identification</h3><p data-fr="SCS identifie la référence et vérifie les spécifications techniques." data-en="SCS identifies the part number and checks the technical specifications.">SCS identifie la référence et vérifie les spécifications techniques.</p></li>
+      <li><h3 data-fr="Sourcing" data-en="Sourcing">Sourcing</h3><p data-fr="Les sources disponibles sont comparées : des options selon vos priorités." data-en="Available sources are compared: options ranked by your priorities.">Les sources disponibles sont comparées : des options selon vos priorités.</p></li>
+      <li><h3 data-fr="Offre" data-en="Offer">Offre</h3><p data-fr="Prix total rendu Dakar, délai estimatif et garantie, par écrit." data-en="Total landed price in Dakar, estimated lead time and warranty, in writing.">Prix total rendu Dakar, délai estimatif et garantie, par écrit.</p></li>
+      <li><h3 data-fr="Livraison" data-en="Delivery">Livraison</h3><p data-fr="Après validation, SCS coordonne achat, transit et livraison signée." data-en="Once approved, SCS coordinates purchase, clearing and signed delivery.">Après validation, SCS coordonne achat, transit et livraison signée.</p></li>
+    </ol>
+    <p class="note" data-fr="Scénario illustratif du service proposé, et non une mission déjà réalisée." data-en="Illustrative scenario of the proposed service, not a completed assignment.">Scénario illustratif du service proposé, et non une mission déjà réalisée.</p>
+  </div>
+</section>
+
+<section class="band alt">
   <div class="wrap">
     <h2 data-fr="Pourquoi SCS" data-en="Why SCS">Pourquoi SCS</h2>
     <div class="why">
-      <div>
-        <div class="grid4">
-          <div><strong>4 h</strong><b data-fr="Accusé de réception" data-en="Acknowledgment">Accusé de réception</b><span data-fr="Votre demande est prise en charge rapidement par un interlocuteur." data-en="Your request is picked up quickly by a named contact.">Votre demande est prise en charge rapidement par un interlocuteur.</span></div>
-          <div><strong>100 %</strong><b data-fr="Source documentée" data-en="Documented source">Source documentée</b><span data-fr="Fournisseur identifié et facture traçable, aucune substitution sans accord." data-en="Identified supplier and traceable invoice, no substitution without approval.">Fournisseur identifié et facture traçable, aucune substitution sans accord.</span></div>
-          <div><strong>VIN</strong><b data-fr="Compatibilité vérifiée" data-en="Fit verified">Compatibilité vérifiée</b><span data-fr="La bonne pièce dès la première commande." data-en="The right part on the first order.">La bonne pièce dès la première commande.</span></div>
-          <div><strong data-fr="Facture" data-en="Invoice">Facture</strong><b data-fr="Livraison documentée" data-en="Documented delivery">Livraison documentée</b><span data-fr="Facture conforme et bon de livraison signé pour votre comptabilité." data-en="Compliant invoice and signed delivery note for your accounts.">Facture conforme et bon de livraison signé pour votre comptabilité.</span></div>
-        </div>
-        <p class="note" data-fr="Objectifs proposés. Le délai de 4 h concerne la première réponse, pas le devis ni la disponibilité. La traçabilité porte sur le fournisseur ; le pays de fabrication est indiqué lorsqu'il est connu." data-en="Proposed targets. The 4-hour window covers the first response, not the quote or availability. Traceability covers the supplier; the country of manufacture is stated when known.">Objectifs proposés. Le délai de 4 h concerne la première réponse, pas le devis ni la disponibilité. La traçabilité porte sur le fournisseur ; le pays de fabrication est indiqué lorsqu'il est connu.</p>
+      <div class="grid4">
+        <div><strong>VIN</strong><b data-fr="Compatibilité technique vérifiée avant commande" data-en="Technical compatibility checked before ordering">Compatibilité technique vérifiée avant commande</b></div>
+        <div><strong>100 %</strong><b data-fr="Fournisseur identifié, facture traçable" data-en="Identified supplier, traceable invoice">Fournisseur identifié, facture traçable</b></div>
+        <div><strong>1</strong><b data-fr="Un seul interlocuteur, de la demande à la livraison" data-en="One point of contact, from request to delivery">Un seul interlocuteur, de la demande à la livraison</b></div>
+        <div><strong>4 h</strong><b data-fr="Accusé de réception visé, en heures ouvrées" data-en="Targeted acknowledgment, in business hours">Accusé de réception visé, en heures ouvrées</b></div>
       </div>
       <div class="ledger">
-        <h3 data-fr="Ce que comprend un coût rendu Dakar" data-en="What a landed cost in Dakar includes">Ce que comprend un coût rendu Dakar</h3>
+        <h3 data-fr="Votre prix total rendu Dakar comprend" data-en="Your total landed price in Dakar includes">Votre prix total rendu Dakar comprend</h3>
         <dl>
-          <dt>1</dt><dd data-fr="Prix de la pièce chez le fournisseur" data-en="Part price at the supplier">Prix de la pièce chez le fournisseur</dd>
+          <dt>1</dt><dd data-fr="La pièce chez le fournisseur" data-en="The part at the supplier">La pièce chez le fournisseur</dd>
           <dt>2</dt><dd data-fr="Fret et assurance jusqu'à Dakar" data-en="Freight and insurance to Dakar">Fret et assurance jusqu'à Dakar</dd>
-          <dt>3</dt><dd data-fr="Droits, taxes et TVA selon le code douanier" data-en="Duties, taxes and VAT per customs code">Droits, taxes et TVA selon le code douanier</dd>
-          <dt>4</dt><dd data-fr="Transit, manutention et livraison locale" data-en="Clearing, handling and local delivery">Transit, manutention et livraison locale</dd>
-          <dt class="tot">=</dt><dd class="tot" data-fr="Un prix total écrit, avant votre commande" data-en="One written total price, before you order">Un prix total écrit, avant votre commande</dd>
+          <dt>3</dt><dd data-fr="Droits, taxes et TVA applicables" data-en="Applicable duties, taxes and VAT">Droits, taxes et TVA applicables</dd>
+          <dt>4</dt><dd data-fr="Transit et livraison locale" data-en="Clearing and local delivery">Transit et livraison locale</dd>
+          <dt>5</dt><dd data-fr="Frais de sourcing et de service SCS" data-en="SCS sourcing and service fee">Frais de sourcing et de service SCS</dd>
+          <dt class="tot">=</dt><dd class="tot" data-fr="Un prix écrit avant commande, sans frais imprévus" data-en="One written price before ordering, no surprise fees">Un prix écrit avant commande, sans frais imprévus</dd>
         </dl>
-        <p data-fr="Chaque devis indique sa durée de validité et le délai annoncé." data-en="Each quote states its validity period and lead time.">Chaque devis indique sa durée de validité et le délai annoncé.</p>
       </div>
     </div>
-    <ul class="terms">
-      <li><b data-fr="Délai de devis" data-en="Quote turnaround">Délai de devis</b><span data-fr="Visé sous 24 à 72 h ouvrées selon la complexité et la réponse des fournisseurs." data-en="Targeted within 24–72 business hours, depending on complexity and supplier response.">Visé sous 24 à 72 h ouvrées selon la complexité et la réponse des fournisseurs.</span></li>
-      <li><b data-fr="Paiement" data-en="Payment">Paiement</b><span data-fr="Conditions précisées dans chaque offre ; acompte demandé sur les commandes spéciales ou importées." data-en="Terms set out in each offer; a deposit is required on special or imported orders.">Conditions précisées dans chaque offre ; acompte demandé sur les commandes spéciales ou importées.</span></li>
-      <li><b data-fr="Garantie et retours" data-en="Warranty & returns">Garantie et retours</b><span data-fr="Garantie du fabricant ou du fournisseur transmise lorsqu'elle existe ; conditions de retour précisées au devis." data-en="Manufacturer or supplier warranty passed on where it exists; return terms set out in the quote.">Garantie du fabricant ou du fournisseur transmise lorsqu'elle existe ; conditions de retour précisées au devis.</span></li>
-      <li><b data-fr="Taille de commande" data-en="Order size">Taille de commande</b><span data-fr="Une pièce urgente ou une liste complète : les deux sont traitées." data-en="A single urgent part or a full list: we handle both.">Une pièce urgente ou une liste complète : les deux sont traitées.</span></li>
-    </ul>
-  </div>
-</section>
-
-<section class="band alt" id="methode">
-  <div class="wrap">
-    <h2 data-fr="Notre méthode, de la demande à la facture" data-en="Our process, from request to invoice">Notre méthode, de la demande à la facture</h2>
-    <ol class="steps">
-      <li><h3 data-fr="Demande" data-en="Request">Demande</h3><p data-fr="Description, photo, liste ou référence." data-en="Description, photo, list or part number.">Description, photo, liste ou référence.</p><em data-fr="Vous : pas besoin de connaître la référence" data-en="You: no need to know the part number">Vous : pas besoin de connaître la référence</em></li>
-      <li><h3 data-fr="Sourcing" data-en="Sourcing">Sourcing</h3><p data-fr="Sources qualifiées comparées lorsque possible." data-en="Qualified sources compared where possible.">Sources qualifiées comparées lorsque possible.</p><em data-fr="Vous obtenez : le meilleur compromis prix-délai" data-en="You get: the best price/lead-time balance">Vous obtenez : le meilleur compromis prix-délai</em></li>
-      <li><h3 data-fr="Devis" data-en="Quote">Devis</h3><p data-fr="Coût rendu, délai, validité, conditions." data-en="Landed cost, lead time, validity, terms.">Coût rendu, délai, validité, conditions.</p><em data-fr="Vous obtenez : un prix total écrit" data-en="You get: one written total price">Vous obtenez : un prix total écrit</em></li>
-      <li><h3 data-fr="Exécution" data-en="Fulfillment">Exécution</h3><p data-fr="Achat, puis transit par un transitaire agréé indépendant." data-en="Purchase, then clearing by an independent licensed forwarder.">Achat, puis transit par un transitaire agréé indépendant.</p><em data-fr="Vous obtenez : un suivi à chaque étape" data-en="You get: updates at every stage">Vous obtenez : un suivi à chaque étape</em></li>
-      <li><h3 data-fr="Livraison" data-en="Delivery">Livraison</h3><p data-fr="Contrôle, bon de livraison signé, facture conforme." data-en="Inspection, signed delivery note, compliant invoice.">Contrôle, bon de livraison signé, facture conforme.</p><em data-fr="Vous obtenez : un dossier complet" data-en="You get: a complete paper trail">Vous obtenez : un dossier complet</em></li>
-    </ol>
-  </div>
-</section>
-
-<section class="band harbor" aria-label="Dakar">
-  <div class="wrap">
-    <h2 data-fr="Le monde comme source, Dakar comme destination" data-en="The world as our source, Dakar as the destination">Le monde comme source, Dakar comme destination</h2>
-    <p data-fr="Le VIN et les spécifications de votre marché priment toujours sur le prix : de nombreuses configurations au Sénégal diffèrent des modèles européens ou nord-américains." data-en="Your VIN and market specifications always come before price: many vehicle configurations in Senegal differ from European or North American models.">Le VIN et les spécifications de votre marché priment toujours sur le prix : de nombreuses configurations au Sénégal diffèrent des modèles européens ou nord-américains.</p>
+    <p class="note" data-fr="Le délai de 4 h concerne l'accusé de réception, pas la localisation de la pièce ni le devis." data-en="The 4-hour target covers acknowledgment, not locating the part or the quote.">Le délai de 4 h concerne l'accusé de réception, pas la localisation de la pièce ni le devis.</p>
   </div>
 </section>
 
 <section class="band" id="equipe">
   <div class="wrap">
-    <span class="kick" data-fr="Qui sommes-nous" data-en="About us">Qui sommes-nous</span>
-    <h2 style="margin-top:6px" data-fr="Quatre expertises complémentaires, un même engagement" data-en="Four complementary areas of expertise, one shared commitment">Quatre expertises complémentaires, un même engagement</h2>
-    <p class="lead" data-fr="Senegal Corporate Supply est une nouvelle entreprise, créée par une équipe aux parcours différents et complémentaires, avec une conviction commune : les entreprises sénégalaises doivent pouvoir compter sur des approvisionnements fiables, transparents et adaptés à leurs exigences opérationnelles." data-en="Senegal Corporate Supply is a new company, created by a team with different and complementary backgrounds and a shared conviction: Senegalese businesses deserve supply they can rely on — dependable, transparent and suited to their operational needs.">Senegal Corporate Supply est une nouvelle entreprise, créée par une équipe aux parcours différents et complémentaires, avec une conviction commune : les entreprises sénégalaises doivent pouvoir compter sur des approvisionnements fiables, transparents et adaptés à leurs exigences opérationnelles.</p>
+    <h2 data-fr="Notre équipe" data-en="Our team">Notre équipe</h2>
+    <p class="lead" data-fr="SCS est une entreprise en cours de constitution, portée par quatre associés aux expertises complémentaires." data-en="SCS is a company in formation, led by four partners with complementary expertise.">SCS est une entreprise en cours de constitution, portée par quatre associés aux expertises complémentaires.</p>
+    <!-- Pour chaque associé validé : remplacer .ph par <img src="img/associe-1.jpg" alt="Nom">, ajouter <p class="nm">Nom — fonction</p> sous le h3. -->
     <div class="team">
-      <article class="mem">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" style="fill:none;stroke:var(--gold);stroke-width:1.8;stroke-linecap:round"/></svg>
-        <h3 data-fr="Business intelligence & pièces automobiles" data-en="Business intelligence & automotive parts">Business intelligence & pièces automobiles</h3>
-        <p data-fr="Plus de quinze ans en Amérique du Nord dans les pièces et services automobiles, la logistique des pièces et l'analyse de performance. Identification technique, analyse des coûts, pilotage par les données." data-en="More than fifteen years in North America in automotive parts and service, parts logistics and performance analysis. Technical identification, cost analysis, data-driven management.">Plus de quinze ans en Amérique du Nord dans les pièces et services automobiles, la logistique des pièces et l'analyse de performance. Identification technique, analyse des coûts, pilotage par les données.</p>
-      </article>
-      <article class="mem">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 16V6h11v10M13 9h4l3 3.5V16h-2M8.3 16.5h6.4" style="fill:none;stroke:var(--gold);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"/><circle cx="6.5" cy="16.5" r="1.8" style="fill:none;stroke:var(--gold);stroke-width:1.8"/><circle cx="16.5" cy="16.5" r="1.8" style="fill:none;stroke:var(--gold);stroke-width:1.8"/></svg>
-        <h3 data-fr="Logistique & supply chain" data-en="Logistics & supply chain">Logistique & supply chain</h3>
-        <p data-fr="Diplômé en logistique, plusieurs années d'expérience des opérations logistiques à Dakar. Fret, transitaires agréés, coûts rendus et suivi des livraisons." data-en="Logistics graduate with several years of logistics operations experience in Dakar. Freight, licensed forwarders, landed costs and delivery tracking.">Diplômé en logistique, plusieurs années d'expérience des opérations logistiques à Dakar. Fret, transitaires agréés, coûts rendus et suivi des livraisons.</p>
-      </article>
-      <article class="mem">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.2" style="fill:none;stroke:var(--gold);stroke-width:1.8"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1" style="fill:none;stroke:var(--gold);stroke-width:1.8;stroke-linecap:round"/></svg>
-        <h3 data-fr="Ingénierie industrielle" data-en="Industrial engineering">Ingénierie industrielle</h3>
-        <p data-fr="Ingénieur industriel, ancien dirigeant au sein de grandes entreprises au Sénégal et en Afrique. Validation des spécifications techniques et compréhension des besoins industriels." data-en="Industrial engineer and former executive at major companies in Senegal and across Africa. Technical specification review and a clear grasp of industrial needs.">Ingénieur industriel, ancien dirigeant au sein de grandes entreprises au Sénégal et en Afrique. Validation des spécifications techniques et compréhension des besoins industriels.</p>
-      </article>
-      <article class="mem">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" style="fill:none;stroke:var(--gold);stroke-width:1.8"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z" style="fill:none;stroke:var(--gold);stroke-width:1.8;stroke-linejoin:round"/></svg>
-        <h3 data-fr="Courtage international" data-en="International brokerage">Courtage international</h3>
-        <p data-fr="Recherche et négociation auprès de fournisseurs internationaux. Sourcing de références difficiles et conditions d'achat." data-en="Search and negotiation with international suppliers. Sourcing of hard-to-find references and purchase terms.">Recherche et négociation auprès de fournisseurs internationaux. Sourcing de références difficiles et conditions d'achat.</p>
-      </article>
+      <article class="mem"><div class="ph" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" style="fill:none;stroke:var(--gold);stroke-width:1.8;stroke-linecap:round"/></svg></div><h3 data-fr="Pièces automobiles & business intelligence" data-en="Automotive parts & business intelligence">Pièces automobiles & business intelligence</h3><p data-fr="Plus de quinze ans en Amérique du Nord : pièces et services automobiles, logistique des pièces, analyse de performance." data-en="More than fifteen years in North America: automotive parts and service, parts logistics, performance analysis.">Plus de quinze ans en Amérique du Nord : pièces et services automobiles, logistique des pièces, analyse de performance.</p></article>
+      <article class="mem"><div class="ph" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 16V6h11v10M13 9h4l3 3.5V16h-2M8.3 16.5h6.4" style="fill:none;stroke:var(--gold);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"/><circle cx="6.5" cy="16.5" r="1.8" style="fill:none;stroke:var(--gold);stroke-width:1.8"/><circle cx="16.5" cy="16.5" r="1.8" style="fill:none;stroke:var(--gold);stroke-width:1.8"/></svg></div><h3 data-fr="Logistique & supply chain" data-en="Logistics & supply chain">Logistique & supply chain</h3><p data-fr="Diplômé en logistique, expérience des opérations logistiques à Dakar : fret, transit, coûts rendus." data-en="Logistics graduate with logistics operations experience in Dakar: freight, clearing, landed costs.">Diplômé en logistique, expérience des opérations logistiques à Dakar : fret, transit, coûts rendus.</p></article>
+      <article class="mem"><div class="ph" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2" style="fill:none;stroke:var(--gold);stroke-width:1.8"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1" style="fill:none;stroke:var(--gold);stroke-width:1.8;stroke-linecap:round"/></svg></div><h3 data-fr="Ingénierie industrielle" data-en="Industrial engineering">Ingénierie industrielle</h3><p data-fr="Ingénieur industriel, ancien dirigeant de grandes entreprises au Sénégal et en Afrique." data-en="Industrial engineer and former executive at major companies in Senegal and across Africa.">Ingénieur industriel, ancien dirigeant de grandes entreprises au Sénégal et en Afrique.</p></article>
+      <article class="mem"><div class="ph" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" style="fill:none;stroke:var(--gold);stroke-width:1.8"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z" style="fill:none;stroke:var(--gold);stroke-width:1.8;stroke-linejoin:round"/></svg></div><h3 data-fr="Courtage international" data-en="International brokerage">Courtage international</h3><p data-fr="Recherche et négociation auprès de fournisseurs internationaux." data-en="Search and negotiation with international suppliers.">Recherche et négociation auprès de fournisseurs internationaux.</p></article>
     </div>
-    <p class="note" data-fr="Les expériences présentées sont celles des associés ; SCS démarrera son activité commerciale en 2027." data-en="The experience described is that of the partners; SCS begins trading in 2027.">Les expériences présentées sont celles des associés ; SCS démarrera son activité commerciale en 2027.</p>
-    <div style="max-width:900px">
-      <div class="ref">
-        <h3 data-fr="Référencement fournisseur" data-en="Supplier registration">Référencement fournisseur</h3>
-        <ul>
-          <li>RCCM & NINEA · <b data-fr="en préparation" data-en="in preparation">en préparation</b></li>
-          <li><span data-fr="Facture normalisée" data-en="Standard tax invoice">Facture normalisée</span> · <b data-fr="en préparation" data-en="in preparation">en préparation</b></li>
-          <li><span data-fr="Conditions générales de vente" data-en="Terms of sale">Conditions générales de vente</span> · <b data-fr="en préparation" data-en="in preparation">en préparation</b></li>
-          <li><span data-fr="Retours et garantie" data-en="Returns & warranty">Retours et garantie</span> · <b data-fr="en préparation" data-en="in preparation">en préparation</b></li>
-          <li><span data-fr="Présentation FR/EN" data-en="FR/EN company profile">Présentation FR/EN</span> · <b data-fr="en préparation" data-en="in preparation">en préparation</b></li>
-        </ul>
-        <p data-fr="Ces documents seront transmis sur demande dès la constitution de la société." data-en="These documents will be provided on request once the company is incorporated.">Ces documents seront transmis sur demande dès la constitution de la société.</p>
-      </div>
-    </div>
+  </div>
+</section>
+
+<section class="band alt" id="conditions">
+  <div class="wrap">
+    <h2 data-fr="Conditions et référencement" data-en="Terms and supplier registration">Conditions et référencement</h2>
+    <ul class="terms">
+      <li><b data-fr="Devis et bons de commande" data-en="Quotes and purchase orders">Devis et bons de commande</b><span data-fr="Offre écrite (délai visé : 24 à 72 h ouvrées selon complexité), exécution sur bon de commande validé. Acompte sur commandes spéciales ou importées." data-en="Written offer (target: 24–72 business hours depending on complexity); fulfilled against an approved purchase order. Deposit on special or imported orders.">Offre écrite (délai visé : 24 à 72 h ouvrées selon complexité), exécution sur bon de commande validé. Acompte sur commandes spéciales ou importées.</span></li>
+      <li><b data-fr="Garantie et retours" data-en="Warranty and returns">Garantie et retours</b><span data-fr="Garantie fabricant ou fournisseur transmise ; conditions de retour précisées dans chaque offre." data-en="Manufacturer or supplier warranty passed on; return terms set out in each offer.">Garantie fabricant ou fournisseur transmise ; conditions de retour précisées dans chaque offre.</span></li>
+      <li><b data-fr="Livraison" data-en="Delivery">Livraison</b><span data-fr="À Dakar ; livraison sur vos sites en région étudiée au cas par cas." data-en="In Dakar; delivery to your regional sites reviewed case by case.">À Dakar ; livraison sur vos sites en région étudiée au cas par cas.</span></li>
+      <li><b data-fr="Achats ponctuels ou récurrents" data-en="One-off or recurring">Achats ponctuels ou récurrents</b><span data-fr="Une pièce urgente, une liste complète ou un besoin régulier." data-en="A single urgent part, a full list or a recurring need.">Une pièce urgente, une liste complète ou un besoin régulier.</span></li>
+    </ul>
+    <p class="regi" data-fr="Cadre commercial proposé, confirmé dans chaque offre. SCS prépare son dossier administratif et commercial en vue de son lancement en 2027 ; les documents de référencement fournisseur (RCCM, NINEA, conditions générales, présentation) seront mis à disposition dès la constitution de la société." data-en="Proposed commercial framework, confirmed in each offer. SCS is preparing its administrative and commercial file ahead of its 2027 launch; supplier registration documents (RCCM, NINEA, terms of sale, company profile) will be available as soon as the company is incorporated.">Cadre commercial proposé, confirmé dans chaque offre. SCS prépare son dossier administratif et commercial en vue de son lancement en 2027 ; les documents de référencement fournisseur (RCCM, NINEA, conditions générales, présentation) seront mis à disposition dès la constitution de la société.</p>
   </div>
 </section>
 
 <section class="band quote" id="devis">
   <div class="wrap">
-    <span class="kick" data-fr="Confiez-nous votre prochaine recherche de pièce" data-en="Trust us with your next parts search">Confiez-nous votre prochaine recherche de pièce</span>
-    <h2 data-fr="Une référence complexe, un équipement immobilisé ou un achat urgent ?" data-en="A complex reference, equipment off the road or an urgent purchase?">Une référence complexe, un équipement immobilisé ou un achat urgent ?</h2>
-    <p class="lead" data-fr="Transmettez-nous votre besoin et découvrez notre approche. Une description ou une photo suffit : nous vous répondons avec une offre détaillée, sans engagement d'achat." data-en="Send us your need and see how we work. A description or a photo is enough: we reply with a detailed offer, with no obligation to buy.">Transmettez-nous votre besoin et découvrez notre approche. Une description ou une photo suffit : nous vous répondons avec une offre détaillée, sans engagement d'achat.</p>
+    <h2 data-fr="Votre fournisseur habituel n'a pas la pièce ?" data-en="Your usual supplier doesn't have the part?">Votre fournisseur habituel n'a pas la pièce ?</h2>
+    <p class="lead" data-fr="Une description ou une photo suffit. Nous répondons avec une offre détaillée, sans engagement d'achat." data-en="A description or a photo is enough. We reply with a detailed offer, with no obligation to buy.">Une description ou une photo suffit. Nous répondons avec une offre détaillée, sans engagement d'achat.</p>
     <form id="rfq" name="rfq" method="POST" action="/merci.html" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data" novalidate>
       <input type="hidden" name="form-name" value="rfq">
       <input type="hidden" name="reference" id="f-ref">
       <input type="hidden" name="langue" id="f-lang" value="fr">
-      <p class="hp"><label>Ne pas remplir <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <div class="hp" aria-hidden="true"><label>Ne pas remplir <input name="bot-field" tabindex="-1" autocomplete="off"></label></div>
 
       <fieldset class="full">
         <legend data-fr="Type de demande *" data-en="Request type *">Type de demande *</legend>
@@ -556,47 +532,54 @@ footer p+p{margin-top:8px}
       <label><span data-fr="Nom du contact *" data-en="Contact name *">Nom du contact *</span><input name="nom" id="f-name" required autocomplete="name"></label>
       <label><span data-fr="E-mail professionnel" data-en="Work email">E-mail professionnel</span><input type="email" name="email" id="f-mail" autocomplete="email"></label>
       <label><span data-fr="Téléphone / WhatsApp" data-en="Phone / WhatsApp">Téléphone / WhatsApp</span><input type="tel" name="telephone" id="f-tel" autocomplete="tel" placeholder="+221"></label>
-      <p class="full h" style="margin-top:-6px"><small class="h" data-fr="Indiquez au moins un moyen de contact." data-en="Provide at least one contact method.">Indiquez au moins un moyen de contact.</small></p>
+      <p class="full" style="margin-top:-6px"><small class="h" data-fr="Indiquez au moins un moyen de contact." data-en="Provide at least one contact method.">Indiquez au moins un moyen de contact.</small></p>
 
-      <label class="full"><span data-fr="Votre besoin" data-en="What you need">Votre besoin</span><small class="h" id="desc-h" data-fr="Décrivez la pièce ou l'équipement, ou joignez simplement une photo ou votre liste." data-en="Describe the part or equipment, or simply attach a photo or your list.">Décrivez la pièce ou l'équipement, ou joignez simplement une photo ou votre liste.</small><textarea name="besoin" id="f-msg"></textarea></label>
+      <label class="full"><span data-fr="Votre besoin" data-en="What you need">Votre besoin</span><small class="h" data-fr="Décrivez la pièce ou l'équipement, ou joignez simplement une photo ou votre liste." data-en="Describe the part or equipment, or simply attach a photo or your list.">Décrivez la pièce ou l'équipement, ou joignez simplement une photo ou votre liste.</small><textarea name="besoin" id="f-msg"></textarea></label>
 
       <div class="full">
         <span style="font-weight:600;font-size:14.5px" data-fr="Pièces jointes (jusqu'à 2 fichiers, 8 Mo au total)" data-en="Attachments (up to 2 files, 8 MB total)">Pièces jointes (jusqu'à 2 fichiers, 8 Mo au total)</span>
         <div style="display:grid;gap:10px;margin-top:6px">
-          <div class="file"><input class="sr" type="file" name="piece_jointe_1" id="f-file1" accept=".pdf,.jpg,.jpeg,.png,.webp,.heic,.xlsx,.xls,.csv"><label class="pick" for="f-file1" data-fr="Choisir un fichier" data-en="Choose a file">Choisir un fichier</label><span class="fn" id="fn1" data-empty="1">Aucun fichier sélectionné</span></div>
-          <div class="file"><input class="sr" type="file" name="piece_jointe_2" id="f-file2" accept=".pdf,.jpg,.jpeg,.png,.webp,.heic,.xlsx,.xls,.csv"><label class="pick" for="f-file2" data-fr="Choisir un fichier" data-en="Choose a file">Choisir un fichier</label><span class="fn" id="fn2" data-empty="1">Aucun fichier sélectionné</span></div>
+          <div class="file"><input class="sr" type="file" name="piece_jointe_1" id="f-file1" accept=".pdf,.jpg,.jpeg,.png,.webp,.heic,.xlsx,.xls,.csv"><label class="pick" for="f-file1" data-fr="Choisir un fichier" data-en="Choose a file">Choisir un fichier</label><span class="fn" id="fn1">Aucun fichier sélectionné</span></div>
+          <div class="file"><input class="sr" type="file" name="piece_jointe_2" id="f-file2" accept=".pdf,.jpg,.jpeg,.png,.webp,.heic,.xlsx,.xls,.csv"><label class="pick" for="f-file2" data-fr="Choisir un fichier" data-en="Choose a file">Choisir un fichier</label><span class="fn" id="fn2">Aucun fichier sélectionné</span></div>
         </div>
-        <small class="h" data-fr="Photo de la plaque VIN ou de la pièce, carte grise, liste d'achat ou demande de prix (PDF, image, Excel)." data-en="Photo of the VIN plate or part, registration card, purchase list or RFQ (PDF, image, Excel).">Photo de la plaque VIN ou de la pièce, carte grise, liste d'achat ou demande de prix (PDF, image, Excel).</small>
       </div>
 
+      <fieldset>
+        <legend data-fr="Équipement immobilisé ?" data-en="Equipment off the road?">Équipement immobilisé ?</legend>
+        <div class="yn">
+          <label><input type="radio" name="immobilise" value="oui"><span data-fr="Oui" data-en="Yes">Oui</span></label>
+          <label><input type="radio" name="immobilise" value="non"><span data-fr="Non" data-en="No">Non</span></label>
+        </div>
+      </fieldset>
+      <label><span data-fr="Pièce d'origine ou équivalent" data-en="OEM or equivalent">Pièce d'origine ou équivalent</span>
+        <select name="origine" id="f-oem">
+          <option value="" data-fr="— Choisir —" data-en="— Select —">— Choisir —</option>
+          <option value="origine" data-fr="Origine uniquement" data-en="OEM only">Origine uniquement</option>
+          <option value="equivalent" data-fr="Équivalent qualifié accepté" data-en="Qualified equivalent accepted">Équivalent qualifié accepté</option>
+          <option value="conseil" data-fr="À nous conseiller" data-en="Advise us">À nous conseiller</option>
+        </select></label>
+
       <details class="tech full">
-        <summary data-fr="Ajouter des informations techniques (facultatif)" data-en="Add technical details (optional)">Ajouter des informations techniques (facultatif)</summary>
+        <summary data-fr="Ajouter des détails (facultatif)" data-en="Add details (optional)">Ajouter des détails (facultatif)</summary>
         <div class="tgrid">
           <label><span id="l-model" data-fr="Véhicule ou équipement (marque, modèle, année)" data-en="Vehicle or equipment (make, model, year)">Véhicule ou équipement (marque, modèle, année)</span><input name="modele" id="f-model"></label>
           <label><span data-fr="VIN / numéro de série" data-en="VIN / serial number">VIN / numéro de série</span><input name="vin" id="f-vin"></label>
           <label><span data-fr="Référence pièce" data-en="Part number">Référence pièce</span><input name="reference_piece" id="f-pn"></label>
           <label><span data-fr="Quantité" data-en="Quantity">Quantité</span><input type="number" min="1" name="quantite" id="f-qty" inputmode="numeric"></label>
+          <label><span data-fr="Votre référence interne / RFQ" data-en="Your internal reference / RFQ">Votre référence interne / RFQ</span><input name="ref_interne" id="f-rfq"></label>
+          <label><span data-fr="Date de livraison souhaitée" data-en="Preferred delivery date">Date de livraison souhaitée</span><input type="date" name="date_souhaitee" id="f-date"></label>
+          <label class="full"><span data-fr="Lieu de livraison" data-en="Delivery location">Lieu de livraison</span><input name="destination" id="f-dest" data-fr-ph="Ex. : Dakar, Diamniadio, Thiès, site minier…" data-en-ph="E.g. Dakar, Diamniadio, Thiès, mine site…" placeholder="Ex. : Dakar, Diamniadio, Thiès, site minier…"></label>
         </div>
       </details>
 
-      <label><span data-fr="Urgence" data-en="Urgency">Urgence</span>
-        <select name="urgence" id="f-urg">
-          <option value="" data-fr="— Choisir —" data-en="— Select —">— Choisir —</option>
-          <option value="immobilise" data-fr="Véhicule ou équipement immobilisé" data-en="Vehicle or equipment off the road">Véhicule ou équipement immobilisé</option>
-          <option value="2-semaines" data-fr="Sous 2 semaines" data-en="Within 2 weeks">Sous 2 semaines</option>
-          <option value="planifie" data-fr="Maintenance planifiée" data-en="Planned maintenance">Maintenance planifiée</option>
-        </select></label>
-      <label><span data-fr="Date de livraison souhaitée" data-en="Preferred delivery date">Date de livraison souhaitée</span><input type="date" name="date_souhaitee" id="f-date"></label>
-      <label class="full"><span data-fr="Lieu de livraison" data-en="Delivery location">Lieu de livraison</span><input name="destination" id="f-dest" data-fr-ph="Ex. : Dakar, Diamniadio, Thiès, site minier…" data-en-ph="E.g. Dakar, Diamniadio, Thiès, mine site…" placeholder="Ex. : Dakar, Diamniadio, Thiès, site minier…"></label>
-
-      <label class="check full"><input type="checkbox" name="consentement" id="f-ok" required><span data-fr="J'accepte que SCS traite ces informations pour répondre à ma demande. Les détails techniques nécessaires peuvent être transmis à des fournisseurs ou prestataires autorisés pour identifier la pièce ; mes coordonnées ne sont ni vendues ni utilisées à d'autres fins." data-en="I agree that SCS may process this information to answer my request. Necessary technical details may be shared with authorized suppliers or service providers to identify the part; my contact details are never sold or used for other purposes.">J'accepte que SCS traite ces informations pour répondre à ma demande. Les détails techniques nécessaires peuvent être transmis à des fournisseurs ou prestataires autorisés pour identifier la pièce ; mes coordonnées ne sont ni vendues ni utilisées à d'autres fins.</span></label>
+      <label class="check full"><input type="checkbox" name="consentement" id="f-ok" required><span data-fr="J'accepte que SCS traite ces informations pour répondre à ma demande. Les détails techniques nécessaires peuvent être transmis à des fournisseurs ou prestataires autorisés ; mes coordonnées ne sont ni vendues ni utilisées à d'autres fins." data-en="I agree that SCS may process this information to answer my request. Necessary technical details may be shared with authorized suppliers or service providers; my contact details are never sold or used for other purposes.">J'accepte que SCS traite ces informations pour répondre à ma demande. Les détails techniques nécessaires peuvent être transmis à des fournisseurs ou prestataires autorisés ; mes coordonnées ne sont ni vendues ni utilisées à d'autres fins.</span></label>
 
       <p class="err full" id="err" role="alert"></p>
       <div class="send full">
-        <button class="btn gold" type="submit"><span data-fr="Soumettre ma demande" data-en="Submit my request">Soumettre ma demande</span> →</button>
-        <small data-fr="Pré-lancement : demande préliminaire, sans engagement." data-en="Pre-launch: preliminary inquiry, no obligation.">Pré-lancement : demande préliminaire, sans engagement.</small>
+        <button class="btn gold" type="submit"><span data-fr="Soumettre ma demande de prix" data-en="Submit my quote request">Soumettre ma demande de prix</span> →</button>
+        <small data-fr="Pré-lancement : demande préliminaire, sans engagement. Un numéro de dossier vous est attribué à l'envoi." data-en="Pre-launch: preliminary inquiry, no obligation. A request number is issued on submission.">Pré-lancement : demande préliminaire, sans engagement. Un numéro de dossier vous est attribué à l'envoi.</small>
         <a class="wa btn line" id="wa" href="#" style="border-color:#102B46;color:#102B46">WhatsApp</a>
-        <span class="ok" id="ok" role="status" data-fr="Aperçu : formulaire valide. L'envoi sera actif une fois le site en ligne." data-en="Preview: form is valid. Sending goes live once the site is published.">Aperçu : formulaire valide. L'envoi sera actif une fois le site en ligne.</span>
+        <span class="ok" id="ok" role="status" data-fr="Aperçu : formulaire valide. L'envoi est actif sur le site en ligne." data-en="Preview: form is valid. Sending works on the live site.">Aperçu : formulaire valide. L'envoi est actif sur le site en ligne.</span>
       </div>
     </form>
   </div>
@@ -617,11 +600,11 @@ footer p+p{margin-top:8px}
       </div>
       <div>
         <h3 data-fr="Statut" data-en="Status">Statut</h3>
-        <p data-fr="Société en cours de constitution. Les demandes reçues avant le démarrage commercial (2027) sont des demandes préliminaires." data-en="Company in formation. Requests received before commercial launch (2027) are preliminary inquiries.">Société en cours de constitution. Les demandes reçues avant le démarrage commercial (2027) sont des demandes préliminaires.</p>
+        <p data-fr="Société en cours de constitution. Démarrage commercial prévu en 2027 ; les demandes reçues d'ici là sont préliminaires." data-en="Company in formation. Commercial launch planned for 2027; requests received until then are preliminary.">Société en cours de constitution. Démarrage commercial prévu en 2027 ; les demandes reçues d'ici là sont préliminaires.</p>
       </div>
     </div>
     <div class="legal">
-      <span>© 2026 Senegal Corporate Supply · <span data-fr="Les illustrations sont indicatives. Les descriptions d'expérience professionnelle n'impliquent aucune affiliation ni approbation d'un employeur." data-en="Illustrations are indicative. Descriptions of professional experience do not imply any employer affiliation or endorsement.">Les illustrations sont indicatives. Les descriptions d'expérience professionnelle n'impliquent aucune affiliation ni approbation d'un employeur.</span></span>
+      <span>© 2026 Senegal Corporate Supply · <span data-fr="Illustrations indicatives. Les expériences présentées sont celles des associés et n'impliquent aucune affiliation ni approbation d'un employeur." data-en="Illustrations are indicative. The experience described is the partners' own and implies no employer affiliation or endorsement.">Illustrations indicatives. Les expériences présentées sont celles des associés et n'impliquent aucune affiliation ni approbation d'un employeur.</span></span>
       <span class="dalal"><span data-fr="Site conçu par" data-en="Website by">Site conçu par</span> <a href="https://dalaltechnologies.com/" target="_blank" rel="noopener">Dalal Technologies</a></span>
     </div>
   </div>
