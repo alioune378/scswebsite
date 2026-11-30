@@ -140,7 +140,12 @@ nav a:hover{color:var(--head)}
 .harbor h2{color:#fff;max-width:24ch}
 .harbor p{color:#dbe3ec;max-width:58ch;margin-top:10px}
 
-/* founder */
+/* team */
+.team{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:24px}
+.mem{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--navy);border-radius:10px;padding:18px}
+:root[data-theme=dark] .mem{border-top-color:var(--gold)}
+.mem svg{width:30px;height:30px;margin-bottom:10px}
+.mem p{color:var(--mute);font-size:14.5px;margin-top:6px;line-height:1.5}
 .founder{display:grid;grid-template-columns:200px minmax(0,1fr);gap:clamp(22px,4vw,48px);align-items:start}
 .portrait{width:200px;aspect-ratio:4/5;border-radius:12px;background:var(--bg2);border:1px solid var(--line);display:grid;place-items:center;overflow:hidden}
 .portrait span{font-stretch:118%;font-weight:800;font-size:46px;color:var(--head);letter-spacing:.04em}
@@ -199,7 +204,7 @@ footer p+p{margin-top:8px}
 .legal{border-top:1px solid #20384f;margin-top:30px;padding-top:18px;display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between;font-size:13.5px}
 .dalal a{color:#e8d3a8;font-weight:700;text-decoration:none}.dalal a:hover{text-decoration:underline}
 
-@media(max-width:1020px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.four,.sectors{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:1020px){.team{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.four,.sectors{grid-template-columns:repeat(2,minmax(0,1fr))}
   .menu,.hq{display:inline-flex;align-items:center;justify-content:center}.lang{margin-left:auto}
   nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:6px max(5vw,18px) 12px}
   nav.open{display:flex}nav a{padding:12px 0;border-bottom:1px solid var(--line);font-size:16px}}
@@ -207,7 +212,7 @@ footer p+p{margin-top:8px}
   .sheet{justify-self:center;max-width:380px}.sheet::before{inset:10px -8px -8px 10px}.slip{left:8px;bottom:8px}
   form,.tgrid,.cats{grid-template-columns:minmax(0,1fr)}.founder{grid-template-columns:110px minmax(0,1fr)}.portrait{width:110px}.portrait span{font-size:28px}
   .harbor::before{background:rgba(10,25,47,.8)}}
-@media(max-width:600px){.hero h1{font-size:34px}.hero .lead{font-size:16.5px}.lead{font-size:16px}
+@media(max-width:560px){.team{grid-template-columns:minmax(0,1fr)}}@media(max-width:600px){.hero h1{font-size:34px}.hero .lead{font-size:16.5px}.lead{font-size:16px}
   .steps{grid-template-columns:minmax(0,1fr)}.steps li{display:grid;grid-template-columns:30px minmax(0,1fr);column-gap:12px;padding:14px}.steps li::before{grid-row:span 3;margin:0}
   .grid4 div{padding:13px}.grid4 span{font-size:13.5px}.spec .body{padding:12px 14px 14px}.spec p{font-size:13.5px}
   .wm span{font-size:10px}.brand svg{width:30px;height:34px}.wm b{font-size:14px}}
@@ -280,7 +285,7 @@ footer p+p{margin-top:8px}
       <a href="#expertises" data-fr="Expertises" data-en="Expertise">Expertises</a>
       <a href="#pieces" data-fr="Pièces" data-en="Parts">Pièces</a>
       <a href="#methode" data-fr="Méthode" data-en="Approach">Méthode</a>
-      <a href="#fondateur" data-fr="Qui sommes-nous" data-en="About">Qui sommes-nous</a>
+      <a href="#equipe" data-fr="Qui sommes-nous" data-en="About">Qui sommes-nous</a>
       <a href="#devis" data-fr="Demande de devis" data-en="Request a quote">Demande de devis</a>
     </nav>
     <div class="lang" role="group" aria-label="Langue / Language">
@@ -473,16 +478,35 @@ footer p+p{margin-top:8px}
   </div>
 </section>
 
-<section class="band" id="fondateur">
-  <div class="wrap founder">
-    <!-- Remplacer par la photo du fondateur : <img src="img/fondateur.jpg" alt="Pape Alioune Sène"> -->
-    <div class="portrait" id="portrait"><span aria-hidden="true">PAS</span></div>
-    <div>
-      <span class="kick" data-fr="Qui sommes-nous" data-en="About us">Qui sommes-nous</span>
-      <h2 data-fr="Une expertise internationale au service des entreprises sénégalaises" data-en="International expertise for Senegalese businesses">Une expertise internationale au service des entreprises sénégalaises</h2>
-      <p data-fr="Senegal Corporate Supply est une nouvelle entreprise, née d'une conviction : les entreprises sénégalaises doivent pouvoir compter sur des approvisionnements fiables, transparents et adaptés à leurs exigences opérationnelles." data-en="Senegal Corporate Supply is a new company, founded on a conviction: Senegalese businesses deserve supply they can rely on — dependable, transparent and suited to their operational needs.">Senegal Corporate Supply est une nouvelle entreprise, née d'une conviction : les entreprises sénégalaises doivent pouvoir compter sur des approvisionnements fiables, transparents et adaptés à leurs exigences opérationnelles.</p>
-      <p data-fr="Son fondateur, Pape Alioune Sène, apporte plus de quinze ans d'expérience professionnelle en Amérique du Nord dans les pièces et services automobiles, la logistique des pièces, l'analyse de performance et la business intelligence. Cette expérience est la sienne ; SCS démarrera son activité commerciale en 2027." data-en="Its founder, Pape Alioune Sène, brings more than fifteen years of professional experience in North America in automotive parts and service, parts logistics, performance analysis and business intelligence. That experience is his own; SCS begins trading in 2027.">Son fondateur, Pape Alioune Sène, apporte plus de quinze ans d'expérience professionnelle en Amérique du Nord dans les pièces et services automobiles, la logistique des pièces, l'analyse de performance et la business intelligence. Cette expérience est la sienne ; SCS démarrera son activité commerciale en 2027.</p>
-      <p class="sig"><b>Pape Alioune Sène</b><span data-fr="Fondateur — Senegal Corporate Supply" data-en="Founder — Senegal Corporate Supply">Fondateur — Senegal Corporate Supply</span></p>
+<section class="band" id="equipe">
+  <div class="wrap">
+    <span class="kick" data-fr="Qui sommes-nous" data-en="About us">Qui sommes-nous</span>
+    <h2 style="margin-top:6px" data-fr="Quatre expertises complémentaires, un même engagement" data-en="Four complementary areas of expertise, one shared commitment">Quatre expertises complémentaires, un même engagement</h2>
+    <p class="lead" data-fr="Senegal Corporate Supply est une nouvelle entreprise, créée par une équipe aux parcours différents et complémentaires, avec une conviction commune : les entreprises sénégalaises doivent pouvoir compter sur des approvisionnements fiables, transparents et adaptés à leurs exigences opérationnelles." data-en="Senegal Corporate Supply is a new company, created by a team with different and complementary backgrounds and a shared conviction: Senegalese businesses deserve supply they can rely on — dependable, transparent and suited to their operational needs.">Senegal Corporate Supply est une nouvelle entreprise, créée par une équipe aux parcours différents et complémentaires, avec une conviction commune : les entreprises sénégalaises doivent pouvoir compter sur des approvisionnements fiables, transparents et adaptés à leurs exigences opérationnelles.</p>
+    <div class="team">
+      <article class="mem">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" style="fill:none;stroke:var(--gold);stroke-width:1.8;stroke-linecap:round"/></svg>
+        <h3 data-fr="Business intelligence & pièces automobiles" data-en="Business intelligence & automotive parts">Business intelligence & pièces automobiles</h3>
+        <p data-fr="Plus de quinze ans en Amérique du Nord dans les pièces et services automobiles, la logistique des pièces et l'analyse de performance. Identification technique, analyse des coûts, pilotage par les données." data-en="More than fifteen years in North America in automotive parts and service, parts logistics and performance analysis. Technical identification, cost analysis, data-driven management.">Plus de quinze ans en Amérique du Nord dans les pièces et services automobiles, la logistique des pièces et l'analyse de performance. Identification technique, analyse des coûts, pilotage par les données.</p>
+      </article>
+      <article class="mem">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 16V6h11v10M13 9h4l3 3.5V16h-2M8.3 16.5h6.4" style="fill:none;stroke:var(--gold);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"/><circle cx="6.5" cy="16.5" r="1.8" style="fill:none;stroke:var(--gold);stroke-width:1.8"/><circle cx="16.5" cy="16.5" r="1.8" style="fill:none;stroke:var(--gold);stroke-width:1.8"/></svg>
+        <h3 data-fr="Logistique & supply chain" data-en="Logistics & supply chain">Logistique & supply chain</h3>
+        <p data-fr="Diplômé en logistique, plusieurs années d'expérience des opérations logistiques à Dakar. Fret, transitaires agréés, coûts rendus et suivi des livraisons." data-en="Logistics graduate with several years of logistics operations experience in Dakar. Freight, licensed forwarders, landed costs and delivery tracking.">Diplômé en logistique, plusieurs années d'expérience des opérations logistiques à Dakar. Fret, transitaires agréés, coûts rendus et suivi des livraisons.</p>
+      </article>
+      <article class="mem">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.2" style="fill:none;stroke:var(--gold);stroke-width:1.8"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1" style="fill:none;stroke:var(--gold);stroke-width:1.8;stroke-linecap:round"/></svg>
+        <h3 data-fr="Ingénierie industrielle" data-en="Industrial engineering">Ingénierie industrielle</h3>
+        <p data-fr="Ingénieur industriel, ancien dirigeant au sein de grandes entreprises au Sénégal et en Afrique. Validation des spécifications techniques et compréhension des besoins industriels." data-en="Industrial engineer and former executive at major companies in Senegal and across Africa. Technical specification review and a clear grasp of industrial needs.">Ingénieur industriel, ancien dirigeant au sein de grandes entreprises au Sénégal et en Afrique. Validation des spécifications techniques et compréhension des besoins industriels.</p>
+      </article>
+      <article class="mem">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" style="fill:none;stroke:var(--gold);stroke-width:1.8"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z" style="fill:none;stroke:var(--gold);stroke-width:1.8;stroke-linejoin:round"/></svg>
+        <h3 data-fr="Courtage international" data-en="International brokerage">Courtage international</h3>
+        <p data-fr="Recherche et négociation auprès de fournisseurs internationaux. Sourcing de références difficiles et conditions d'achat." data-en="Search and negotiation with international suppliers. Sourcing of hard-to-find references and purchase terms.">Recherche et négociation auprès de fournisseurs internationaux. Sourcing de références difficiles et conditions d'achat.</p>
+      </article>
+    </div>
+    <p class="note" data-fr="Les expériences présentées sont celles des associés ; SCS démarrera son activité commerciale en 2027." data-en="The experience described is that of the partners; SCS begins trading in 2027.">Les expériences présentées sont celles des associés ; SCS démarrera son activité commerciale en 2027.</p>
+    <div style="max-width:900px">
       <div class="ref">
         <h3 data-fr="Référencement fournisseur" data-en="Supplier registration">Référencement fournisseur</h3>
         <ul>
